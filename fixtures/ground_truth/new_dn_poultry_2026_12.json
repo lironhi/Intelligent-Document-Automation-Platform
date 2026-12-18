@@ -1,0 +1,99 @@
+{
+  "case_id": "new_dn_poultry_2026_12",
+  "file": "unseen/documents/new_dn_poultry_2026_12.pdf",
+  "description": "Unseen: poultry delivery note without prices, a single printed date (digital PDF).",
+  "demo_data": true,
+  "expected": {
+    "document_type": "delivery_note",
+    "document_number": "MT-20944",
+    "supplier_name": "עוף הגליל המערבי בע\"מ",
+    "supplier_tax_id": "512881608",
+    "customer_name": "ירזין סלע",
+    "customer_tax_id": "516300423",
+    "document_date": "2026-12-09",
+    "delivery_date": null,
+    "purchase_order_number": null,
+    "target_site": "המטבח המרכזי - לוד",
+    "target_kitchen": "מטבח ייצור ראשי",
+    "currency": null,
+    "subtotal": null,
+    "discount": null,
+    "vat_rate": null,
+    "vat_amount": null,
+    "total_amount": null,
+    "line_items": [
+      {
+        "line_number": 1,
+        "product_name": "חזה עוף טרי",
+        "product_code": "P-11",
+        "description": null,
+        "quantity": "55",
+        "unit_of_measure": "ק\"ג",
+        "unit_price": null,
+        "discount": null,
+        "line_total": null,
+        "vat_rate": null
+      },
+      {
+        "line_number": 2,
+        "product_name": "כרעיים עוף",
+        "product_code": "P-14",
+        "description": null,
+        "quantity": "40",
+        "unit_of_measure": "ק\"ג",
+        "unit_price": null,
+        "discount": null,
+        "line_total": null,
+        "vat_rate": null
+      },
+      {
+        "line_number": 3,
+        "product_name": "כנפיים",
+        "product_code": "P-17",
+        "description": null,
+        "quantity": "25",
+        "unit_of_measure": "ק\"ג",
+        "unit_price": null,
+        "discount": null,
+        "line_total": null,
+        "vat_rate": null
+      },
+      {
+        "line_number": 4,
+        "product_name": "פרגית מנוקה",
+        "product_code": "P-21",
+        "description": null,
+        "quantity": "35",
+        "unit_of_measure": "ק\"ג",
+        "unit_price": null,
+        "discount": null,
+        "line_total": null,
+        "vat_rate": null
+      },
+      {
+        "line_number": 5,
+        "product_name": "עוף שלם",
+        "product_code": "P-02",
+        "description": null,
+        "quantity": "18",
+        "unit_of_measure": "יח'",
+        "unit_price": null,
+        "discount": null,
+        "line_total": null,
+        "vat_rate": null
+      },
+      {
+        "line_number": 6,
+        "product_name": "כבד עוף",
+        "product_code": "P-30",
+        "description": null,
+        "quantity": "8.5",
+        "unit_of_measure": "ק\"ג",
+        "unit_price": null,
+        "discount": null,
+        "line_total": null,
+        "vat_rate": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+# Runtime dependencies (pinned)
+anthropic==2.21.0
+fastapi==0.168.1
+google-genai==3.6.1
+openpyxl==3.1.5
+pillow==13.0.0
+pydantic==2.14.4
+pydantic-settings==2.16.4
+pymupdf==2.2
+python-multipart==0.0.34
+sqlalchemy==2.1.10
+tzdata==2026.6
+uvicorn[standard]==0.58.0

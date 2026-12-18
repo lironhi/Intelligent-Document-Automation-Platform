@@ -1,0 +1,50 @@
+# One-command start:  docker compose up --build   ->  http://localhost:8080
+# Configuration is read from .env (optional). Without it the app starts in DEMO mode.
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    environment:
+      APP_MODE: ${APP_MODE:-demo}
+      LLM_PROVIDER: ${LLM_PROVIDER:-gemini}
+      LLM_MODEL: ${LLM_MODEL:-}   # empty = provider default (gemini-3.1-flash-lite / claude-opus-5-5)
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      LLM_EFFORT: ${LLM_EFFORT:-medium}
+      LLM_TIMEOUT_SECONDS: ${LLM_TIMEOUT_SECONDS:-120}
+      LLM_MAX_RETRIES: ${LLM_MAX_RETRIES:-2}
+      LLM_MAX_TOKENS: ${LLM_MAX_TOKENS:-16000}
+      GEMINI_REQUESTS_PER_MINUTE: ${GEMINI_REQUESTS_PER_MINUTE:-10}
+      GEMINI_MAX_RETRY_WAIT_SECONDS: ${GEMINI_MAX_RETRY_WAIT_SECONDS:-60}
+      GEMINI_MEDIA_RESOLUTION: ${GEMINI_MEDIA_RESOLUTION:-auto}
+      LLM_REFUSAL_FALLBACK: ${LLM_REFUSAL_FALLBACK:-true}
+      LLM_INPUT_PRICE_PER_MTOK: ${LLM_INPUT_PRICE_PER_MTOK:-}
+      LLM_OUTPUT_PRICE_PER_MTOK: ${LLM_OUTPUT_PRICE_PER_MTOK:-}
+      MAX_UPLOAD_MB: ${MAX_UPLOAD_MB:-15}
+      MAX_EMAIL_MB: ${MAX_EMAIL_MB:-30}
+      MAX_ATTACHMENTS_PER_EMAIL: ${MAX_ATTACHMENTS_PER_EMAIL:-10}
+      MAX_PDF_PAGES: ${MAX_PDF_PAGES:-6}
+      CORS_ORIGINS: ${CORS_ORIGINS:-http://localhost:8080}
+      LOG_LEVEL: ${LOG_LEVEL:-INFO}
+    volumes:
+      - app-data:/app/data   # SQLite metadata, Excel workbook, original documents
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import sys, urllib.request; sys.exit(0 if urllib.request.urlopen('http://127.0.0.1:8000/api/health', timeout=3).status == 200 else 1)"]
+      interval: 10s
+      timeout: 4s
+      start_period: 20s
+      retries: 5
+
+  frontend:
+    build: ./frontend
+    ports:
+      - "${APP_PORT:-8080}:80"
+    depends_on:
+      backend:
+        condition: service_healthy
+    restart: unless-stopped
+
+volumes:
+  app-data:

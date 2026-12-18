@@ -1,0 +1,87 @@
+{
+  "case_id": "new_inv_fruit_2026_12_photo",
+  "file": "unseen/documents/new_inv_fruit_2026_12_photo.jpg",
+  "description": "Unseen: fruit invoice from a sole trader (עוסק מורשה), phone photo (JPEG).",
+  "demo_data": true,
+  "expected": {
+    "document_type": "invoice",
+    "document_number": "1187",
+    "supplier_name": "משק כהן - פירות ההר",
+    "supplier_tax_id": "039182746",
+    "customer_name": "ירזין סלע",
+    "customer_tax_id": "516300423",
+    "document_date": "2026-12-10",
+    "delivery_date": null,
+    "purchase_order_number": null,
+    "target_site": "מגדל אורבן-דאטה, תל אביב",
+    "target_kitchen": "קפיטריה לובי",
+    "currency": "ILS",
+    "subtotal": "1730.00",
+    "discount": null,
+    "vat_rate": "18",
+    "vat_amount": "311.40",
+    "total_amount": "2041.40",
+    "line_items": [
+      {
+        "line_number": 1,
+        "product_name": "תפוחי עץ פינק ליידי",
+        "product_code": "F-01",
+        "description": null,
+        "quantity": "60",
+        "unit_of_measure": "ק\"ג",
+        "unit_price": "9.90",
+        "discount": null,
+        "line_total": "594.00",
+        "vat_rate": null
+      },
+      {
+        "line_number": 2,
+        "product_name": "בננות",
+        "product_code": "F-05",
+        "description": null,
+        "quantity": "45",
+        "unit_of_measure": "ק\"ג",
+        "unit_price": "7.50",
+        "discount": null,
+        "line_total": "337.50",
+        "vat_rate": null
+      },
+      {
+        "line_number": 3,
+        "product_name": "תפוזים",
+        "product_code": "F-09",
+        "description": null,
+        "quantity": "50",
+        "unit_of_measure": "ק\"ג",
+        "unit_price": "5.20",
+        "discount": null,
+        "line_total": "260.00",
+        "vat_rate": null
+      },
+      {
+        "line_number": 4,
+        "product_name": "אגסים",
+        "product_code": "F-12",
+        "description": null,
+        "quantity": "25",
+        "unit_of_measure": "ק\"ג",
+        "unit_price": "11.40",
+        "discount": null,
+        "line_total": "285.00",
+        "vat_rate": null
+      },
+      {
+        "line_number": 5,
+        "product_name": "ענבים ירוקים",
+        "product_code": "F-20",
+        "description": null,
+        "quantity": "15",
+        "unit_of_measure": "ק\"ג",
+        "unit_price": "16.90",
+        "discount": null,
+        "line_total": "253.50",
+        "vat_rate": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "note": "DEMO MODE lookup: SHA-256 of a bundled sample document -> simulated response file.",
+  "by_sha256": {
+    "dfd02a482a8e58a5211d22eca995a742c833b1c71ee9516cd81956180cd774f0": "inv_sharon_2026_09",
+    "c65b459ed6baf4f1ebe0e77df89dedd3e238c6bce2234d8fc7ff85f331315b71": "inv_sharon_2026_10",
+    "2fe68c8694514899df7e21365ec6e37cd820fb36bc3bef9908625ce7c69a68dc": "inv_sharon_2026_11_scan",
+    "10f1fbd7750245bbf50d0022b940b642f8c983b70e618b847a20b51020f3e11a": "inv_galil_2026_10",
+    "28de26ed149d7a36e1ed8d1bdc0816992c9f6b787385408fbf0824b8d801426e": "dn_galil_2026_10",
+    "3959908850ae0be59e68b84f37ce4488bae2947061ff094522c1de5b58bc1e4b": "inv_yam_2026_10_photo",
+    "2086bdeee7fbd1fd87b0916daa1dc3e945943f6616da92e22651771f4a465542": "inv_bakery_2026_11",
+    "a67a1e1ed54ed340ed442bdc1d74782bffebdd28d99ecbf2c3f4d6757e4003a9": "dn_golan_2026_11_photo",
+    "9d6422769915bf2ab5ce5517926a997321e8aa3420d7142808aded55610851ff": "inv_oren_2026_11",
+    "f50f5ee279c54fe96f41dba93ea3f29ec2922145571cbf2e683a3c55400cc7ac": "inv_coffee_2026_11_inconsistent",
+    "afac9d69730c545a226e05f375413bc368b73497e7932a6a2569f99c4c88670f": "inv_tavlin_2026_12_missing",
+    "3e98e16bc6fec929081a4191a3c8c58579a5a8dcce0149458fd7835ba72136ac": "flyer_emek_2026_12",
+    "e63511f9e13f5f92d290de15d7c44d04e04a62a83d1a0c53e65384df08977fcb": "inv_sharon_2026_12",
+    "bd66c641d6ee7bb9da582210cf4a7a6ef00f8c56d0466b25d0aa81a312741132": "inv_galil_2026_11",
+    "b022c6655801f9684e884734fd3ad5445a30115c711271064f7700df60241174": "inv_sharon_2026_09"
+  },
+  "imperfections": {
+    "inv_sharon_2026_09": "Matches the ground truth.",
+    "inv_sharon_2026_10": "Matches the ground truth.",
+    "inv_sharon_2026_11_scan": "Notes the prompt-injection sentence; values unaffected.",
+    "inv_galil_2026_10": "Matches the ground truth.",
+    "dn_galil_2026_10": "Matches the ground truth.",
+    "inv_yam_2026_10_photo": "Misreads one quantity (8.5 -> 6.5) and misses the customer tax ID; validation flags it.",
+    "inv_bakery_2026_11": "One product name spelled differently, one unit missing.",
+    "dn_golan_2026_11_photo": "Two product codes missed; delivery_date filled although not printed (unexpected field).",
+    "inv_oren_2026_11": "Supplier without legal suffix and a code with spaces (normalisation makes both correct).",
+    "inv_coffee_2026_11_inconsistent": "Copies the printed (inconsistent) total and warns about it.",
+    "inv_tavlin_2026_12_missing": "Matches the ground truth.",
+    "flyer_emek_2026_12": "Matches the ground truth.",
+    "inv_sharon_2026_12": "Misses the purchase order number.",
+    "inv_galil_2026_11": "Matches the ground truth."
+  }
+}

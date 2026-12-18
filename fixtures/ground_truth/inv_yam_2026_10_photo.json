@@ -1,0 +1,99 @@
+{
+  "case_id": "inv_yam_2026_10_photo",
+  "file": "documents/inv_yam_2026_10_photo.jpg",
+  "description": "Fish invoice photographed with a phone (JPEG, rotated, noisy).",
+  "demo_data": true,
+  "expected": {
+    "document_type": "invoice",
+    "document_number": "7714",
+    "supplier_name": "דגי הים התיכון בע\"מ",
+    "supplier_tax_id": "513992149",
+    "customer_name": "ירזין סלע",
+    "customer_tax_id": "516300423",
+    "document_date": "2026-10-27",
+    "delivery_date": null,
+    "purchase_order_number": null,
+    "target_site": "מגדל אורבן-דאטה, תל אביב",
+    "target_kitchen": "קפיטריה לובי",
+    "currency": "ILS",
+    "subtotal": "3558.50",
+    "discount": null,
+    "vat_rate": "18",
+    "vat_amount": "640.53",
+    "total_amount": "4199.03",
+    "line_items": [
+      {
+        "line_number": 1,
+        "product_name": "פילה סלמון טרי",
+        "product_code": "3001",
+        "description": null,
+        "quantity": "18.5",
+        "unit_of_measure": "ק\"ג",
+        "unit_price": "89.00",
+        "discount": null,
+        "line_total": "1646.50",
+        "vat_rate": null
+      },
+      {
+        "line_number": 2,
+        "product_name": "פילה דניס",
+        "product_code": "3002",
+        "description": null,
+        "quantity": "12",
+        "unit_of_measure": "ק\"ג",
+        "unit_price": "74.00",
+        "discount": null,
+        "line_total": "888.00",
+        "vat_rate": null
+      },
+      {
+        "line_number": 3,
+        "product_name": "פילה מושט",
+        "product_code": "3003",
+        "description": null,
+        "quantity": "8.5",
+        "unit_of_measure": "ק\"ג",
+        "unit_price": "46.00",
+        "discount": null,
+        "line_total": "391.00",
+        "vat_rate": null
+      },
+      {
+        "line_number": 4,
+        "product_name": "שרימפס קפוא 21/25",
+        "product_code": "3004",
+        "description": null,
+        "quantity": "6",
+        "unit_of_measure": "ק\"ג",
+        "unit_price": "69.00",
+        "discount": null,
+        "line_total": "414.00",
+        "vat_rate": null
+      },
+      {
+        "line_number": 5,
+        "product_name": "קלמרי טבעות",
+        "product_code": "3005",
+        "description": null,
+        "quantity": "5",
+        "unit_of_measure": "ק\"ג",
+        "unit_price": "39.00",
+        "discount": null,
+        "line_total": "195.00",
+        "vat_rate": null
+      },
+      {
+        "line_number": 6,
+        "product_name": "אריזת קלקר",
+        "product_code": "3006",
+        "description": null,
+        "quantity": "4",
+        "unit_of_measure": "יח'",
+        "unit_price": "6.00",
+        "discount": null,
+        "line_total": "24.00",
+        "vat_rate": null
+      }
+    ]
+  }
+}

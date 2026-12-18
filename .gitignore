@@ -1,0 +1,31 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Employer's assignment brief and personal video-recording notes (kept local, not published)
+docs/assignment/
+home-assignment-*.pdf
+docs/VIDEO_*.md
+
+# Runtime data (SQLite, workbook, uploaded documents)
+data/*
+!data/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Node
+node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

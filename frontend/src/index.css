@@ -1,0 +1,51 @@
+@import "tailwindcss";
+@import "@fontsource/ibm-plex-sans-hebrew/400.css";
+@import "@fontsource/ibm-plex-sans-hebrew/500.css";
+@import "@fontsource/ibm-plex-sans-hebrew/600.css";
+@import "@fontsource/ibm-plex-mono/400.css";
+
+@theme {
+  --font-sans: "IBM Plex Sans Hebrew", system-ui, "Segoe UI", Arial, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, Consolas, monospace;
+
+  --color-ink: #17212b;
+  --color-muted: #5a6672;
+  --color-faint: #8a949e;
+  --color-line: #e3e6ea;
+  --color-line-strong: #cbd1d7;
+  --color-canvas: #f4f5f7;
+  --color-surface: #ffffff;
+  --color-brand: #1f3a4d;
+  --color-brand-strong: #152a39;
+  --color-brand-soft: #e8eef3;
+  --color-series-1: #257de0;
+  --color-series-2: #f47230;
+  --color-series-3: #00b894;
+}
+
+html,
+body {
+  background: var(--color-canvas);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Numbers, codes and identifiers inside RTL text keep left-to-right order. */
+.ltr {
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-series-1);
+  outline-offset: 2px;
+}
+
+.recharts-tooltip-wrapper {
+  outline: none;
+}

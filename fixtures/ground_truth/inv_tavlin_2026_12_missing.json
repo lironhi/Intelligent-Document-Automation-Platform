@@ -1,0 +1,99 @@
+{
+  "case_id": "inv_tavlin_2026_12_missing",
+  "file": "documents/inv_tavlin_2026_12_missing.pdf",
+  "description": "Small supplier invoice printed without a date or tax ID (missing required fields).",
+  "demo_data": true,
+  "expected": {
+    "document_type": "invoice",
+    "document_number": "1187",
+    "supplier_name": "תבלין המזרח - חיים עזרא",
+    "supplier_tax_id": null,
+    "customer_name": "ירזין סלע",
+    "customer_tax_id": "516300423",
+    "document_date": null,
+    "delivery_date": null,
+    "purchase_order_number": null,
+    "target_site": null,
+    "target_kitchen": null,
+    "currency": "ILS",
+    "subtotal": "934.00",
+    "discount": null,
+    "vat_rate": "18",
+    "vat_amount": "168.12",
+    "total_amount": "1102.12",
+    "line_items": [
+      {
+        "line_number": 1,
+        "product_name": "פפריקה מתוקה",
+        "product_code": null,
+        "description": null,
+        "quantity": "5",
+        "unit_of_measure": "ק\"ג",
+        "unit_price": "38.00",
+        "discount": null,
+        "line_total": "190.00",
+        "vat_rate": null
+      },
+      {
+        "line_number": 2,
+        "product_name": "כמון טחון",
+        "product_code": null,
+        "description": null,
+        "quantity": "3",
+        "unit_of_measure": "ק\"ג",
+        "unit_price": "44.00",
+        "discount": null,
+        "line_total": "132.00",
+        "vat_rate": null
+      },
+      {
+        "line_number": 3,
+        "product_name": "כורכום",
+        "product_code": null,
+        "description": null,
+        "quantity": "2",
+        "unit_of_measure": "ק\"ג",
+        "unit_price": "36.00",
+        "discount": null,
+        "line_total": "72.00",
+        "vat_rate": null
+      },
+      {
+        "line_number": 4,
+        "product_name": "זעתר",
+        "product_code": null,
+        "description": null,
+        "quantity": "4",
+        "unit_of_measure": "ק\"ג",
+        "unit_price": "52.00",
+        "discount": null,
+        "line_total": "208.00",
+        "vat_rate": null
+      },
+      {
+        "line_number": 5,
+        "product_name": "סומק",
+        "product_code": null,
+        "description": null,
+        "quantity": "2",
+        "unit_of_measure": "ק\"ג",
+        "unit_price": "58.00",
+        "discount": null,
+        "line_total": "116.00",
+        "vat_rate": null
+      },
+      {
+        "line_number": 6,
+        "product_name": "פלפל שחור גרוס",
+        "product_code": null,
+        "description": null,
+        "quantity": "3",
+        "unit_of_measure": "ק\"ג",
+        "unit_price": "72.00",
+        "discount": null,
+        "line_total": "216.00",
+        "vat_rate": null
+      }
+    ]
+  }
+}

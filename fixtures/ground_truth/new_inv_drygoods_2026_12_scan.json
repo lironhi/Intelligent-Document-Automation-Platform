@@ -1,0 +1,111 @@
+{
+  "case_id": "new_inv_drygoods_2026_12_scan",
+  "file": "unseen/documents/new_inv_drygoods_2026_12_scan.pdf",
+  "description": "Unseen: dry-goods invoice with a 2% document discount, scanned PDF (no text layer).",
+  "demo_data": true,
+  "expected": {
+    "document_type": "invoice",
+    "document_number": "4410-218",
+    "supplier_name": "מזון יבש הדרום בע\"מ",
+    "supplier_tax_id": "515402261",
+    "customer_name": "ירזין סלע",
+    "customer_tax_id": "516300423",
+    "document_date": "2026-12-03",
+    "delivery_date": null,
+    "purchase_order_number": null,
+    "target_site": "מגדל אינפיניטי, פתח תקווה",
+    "target_kitchen": "קפיטריה קומה 12",
+    "currency": "ILS",
+    "subtotal": "2572.20",
+    "discount": "51.44",
+    "vat_rate": "18",
+    "vat_amount": "453.74",
+    "total_amount": "2974.50",
+    "line_items": [
+      {
+        "line_number": 1,
+        "product_name": "אורז פרסי 5 ק\"ג",
+        "product_code": "D-101",
+        "description": null,
+        "quantity": "10",
+        "unit_of_measure": "שק",
+        "unit_price": "38.50",
+        "discount": null,
+        "line_total": "385.00",
+        "vat_rate": null
+      },
+      {
+        "line_number": 2,
+        "product_name": "קמח לבן 25 ק\"ג",
+        "product_code": "D-140",
+        "description": null,
+        "quantity": "4",
+        "unit_of_measure": "שק",
+        "unit_price": "96.00",
+        "discount": null,
+        "line_total": "384.00",
+        "vat_rate": null
+      },
+      {
+        "line_number": 3,
+        "product_name": "שמן קנולה 18 ליטר",
+        "product_code": "D-220",
+        "description": null,
+        "quantity": "6",
+        "unit_of_measure": "פח",
+        "unit_price": "142.00",
+        "discount": null,
+        "line_total": "852.00",
+        "vat_rate": null
+      },
+      {
+        "line_number": 4,
+        "product_name": "סוכר לבן 1 ק\"ג",
+        "product_code": "D-160",
+        "description": null,
+        "quantity": "40",
+        "unit_of_measure": "יח'",
+        "unit_price": "4.90",
+        "discount": null,
+        "line_total": "196.00",
+        "vat_rate": null
+      },
+      {
+        "line_number": 5,
+        "product_name": "עדשים כתומות 1 ק\"ג",
+        "product_code": "D-310",
+        "description": null,
+        "quantity": "20",
+        "unit_of_measure": "יח'",
+        "unit_price": "9.80",
+        "discount": null,
+        "line_total": "196.00",
+        "vat_rate": null
+      },
+      {
+        "line_number": 6,
+        "product_name": "רסק עגבניות 800 גרם",
+        "product_code": "D-415",
+        "description": null,
+        "quantity": "48",
+        "unit_of_measure": "פחית",
+        "unit_price": "6.40",
+        "discount": null,
+        "line_total": "307.20",
+        "vat_rate": null
+      },
+      {
+        "line_number": 7,
+        "product_name": "פסטה פנה 3 ק\"ג",
+        "product_code": "D-505",
+        "description": null,
+        "quantity": "12",
+        "unit_of_measure": "יח'",
+        "unit_price": "21.00",
+        "discount": null,
+        "line_total": "252.00",
+        "vat_rate": null
+      }
+    ]
+  }
+}

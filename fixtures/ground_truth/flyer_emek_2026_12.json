@@ -1,0 +1,26 @@
+{
+  "case_id": "flyer_emek_2026_12",
+  "file": "documents/flyer_emek_2026_12.pdf",
+  "description": "Marketing flyer - not an invoice or delivery note.",
+  "demo_data": true,
+  "expected": {
+    "document_type": "unknown",
+    "supplier_name": "פירות העמק",
+    "document_number": null,
+    "supplier_tax_id": null,
+    "customer_name": null,
+    "customer_tax_id": null,
+    "document_date": null,
+    "delivery_date": null,
+    "purchase_order_number": null,
+    "target_site": null,
+    "target_kitchen": null,
+    "currency": null,
+    "subtotal": null,
+    "discount": null,
+    "vat_rate": null,
+    "vat_amount": null,
+    "total_amount": null,
+    "line_items": []
+  }
+}

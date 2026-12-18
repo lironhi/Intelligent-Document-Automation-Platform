@@ -1,0 +1,111 @@
+{
+  "case_id": "inv_oren_2026_11",
+  "file": "documents/inv_oren_2026_11.pdf",
+  "description": "Disposables invoice with English product names and line discounts.",
+  "demo_data": true,
+  "expected": {
+    "document_type": "invoice",
+    "document_number": "IN-55018",
+    "supplier_name": "אורן אריזות וחד-פעמי בע\"מ",
+    "supplier_tax_id": "515773208",
+    "customer_name": "ירזין סלע",
+    "customer_tax_id": "516300423",
+    "document_date": "2026-11-25",
+    "delivery_date": null,
+    "purchase_order_number": null,
+    "target_site": "קמפוס נובה-טק, הרצליה פיתוח",
+    "target_kitchen": "מטבח קומה 3",
+    "currency": "ILS",
+    "subtotal": "4059.00",
+    "discount": null,
+    "vat_rate": "18",
+    "vat_amount": "730.62",
+    "total_amount": "4789.62",
+    "line_items": [
+      {
+        "line_number": 1,
+        "product_name": "כפפות ניטריל Nitrile Gloves L",
+        "product_code": "GL-L-100",
+        "description": null,
+        "quantity": "20",
+        "unit_of_measure": "אריזה",
+        "unit_price": "24.90",
+        "discount": "49.80",
+        "line_total": "448.20",
+        "vat_rate": null
+      },
+      {
+        "line_number": 2,
+        "product_name": "מגבות נייר Z-Fold",
+        "product_code": "PT-ZF",
+        "description": null,
+        "quantity": "10",
+        "unit_of_measure": "קרטון",
+        "unit_price": "89.00",
+        "discount": null,
+        "line_total": "890.00",
+        "vat_rate": null
+      },
+      {
+        "line_number": 3,
+        "product_name": "כוסות קרטון 8oz",
+        "product_code": "CUP-8",
+        "description": null,
+        "quantity": "30",
+        "unit_of_measure": "אריזה",
+        "unit_price": "32.00",
+        "discount": "48.00",
+        "line_total": "912.00",
+        "vat_rate": null
+      },
+      {
+        "line_number": 4,
+        "product_name": "מכסים לכוסות 8oz",
+        "product_code": "LID-8",
+        "description": null,
+        "quantity": "30",
+        "unit_of_measure": "אריזה",
+        "unit_price": "18.50",
+        "discount": null,
+        "line_total": "555.00",
+        "vat_rate": null
+      },
+      {
+        "line_number": 5,
+        "product_name": "שקיות אשפה 75X90",
+        "product_code": "BAG-7590",
+        "description": null,
+        "quantity": "40",
+        "unit_of_measure": "גליל",
+        "unit_price": "7.90",
+        "discount": null,
+        "line_total": "316.00",
+        "vat_rate": null
+      },
+      {
+        "line_number": 6,
+        "product_name": "סכו\"ם במבוק",
+        "product_code": "BMB-SET",
+        "description": null,
+        "quantity": "15",
+        "unit_of_measure": "אריזה",
+        "unit_price": "45.00",
+        "discount": null,
+        "line_total": "675.00",
+        "vat_rate": null
+      },
+      {
+        "line_number": 7,
+        "product_name": "נוזל כלים Eco 4L",
+        "product_code": "DW-4L",
+        "description": null,
+        "quantity": "12",
+        "unit_of_measure": "יח'",
+        "unit_price": "21.90",
+        "discount": null,
+        "line_total": "262.80",
+        "vat_rate": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "datasets": [
+    {
+      "key": "development",
+      "name": "סט פיתוח (Development)",
+      "description": "מסמכים ששימשו לכתיבת הפרומפטים ולכיוונם.",
+      "cases": [
+        "inv_sharon_2026_09",
+        "inv_sharon_2026_10",
+        "inv_galil_2026_10",
+        "dn_galil_2026_10",
+        "inv_yam_2026_10_photo",
+        "inv_bakery_2026_11",
+        "inv_oren_2026_11",
+        "inv_coffee_2026_11_inconsistent",
+        "flyer_emek_2026_12"
+      ]
+    },
+    {
+      "key": "holdout",
+      "name": "סט מבחן מוחזק (Held-out)",
+      "description": "מסמכים שהוחזקו בצד כדי לבדוק ששינוי בפרומפט עובד גם על מסמכים חדשים.",
+      "cases": [
+        "inv_sharon_2026_11_scan",
+        "dn_golan_2026_11_photo",
+        "inv_tavlin_2026_12_missing",
+        "inv_sharon_2026_12",
+        "inv_galil_2026_11"
+      ]
+    },
+    {
+      "key": "all",
+      "name": "כל המסמכים (All)",
+      "description": "סט הפיתוח + סט המבחן המוחזק.",
+      "cases": [
+        "inv_sharon_2026_09",
+        "inv_sharon_2026_10",
+        "inv_galil_2026_10",
+        "dn_galil_2026_10",
+        "inv_yam_2026_10_photo",
+        "inv_bakery_2026_11",
+        "inv_oren_2026_11",
+        "inv_coffee_2026_11_inconsistent",
+        "flyer_emek_2026_12",
+        "inv_sharon_2026_11_scan",
+        "dn_golan_2026_11_photo",
+        "inv_tavlin_2026_12_missing",
+        "inv_sharon_2026_12",
+        "inv_galil_2026_11"
+      ]
+    },
+    {
+      "key": "unseen",
+      "name": "מסמכים חדשים (Unseen) - LIVE בלבד",
+      "description": "6 מסמכים שלא שימשו לכתיבת הפרומפטים: ספקים, מוצרים ואתרים חדשים. אין להם תשובות מדומות, ולכן הם נבדקים במצב LIVE בלבד.",
+      "cases": [
+        "new_inv_clean_2026_12",
+        "new_dn_poultry_2026_12",
+        "new_inv_drygoods_2026_12_scan",
+        "new_inv_fruit_2026_12_photo",
+        "new_inv_drinks_2026_12",
+        "new_dn_negev_2026_12_photo"
+      ]
+    }
+  ]
+}

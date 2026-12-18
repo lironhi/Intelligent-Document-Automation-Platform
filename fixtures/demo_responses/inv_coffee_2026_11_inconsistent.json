@@ -1,0 +1,85 @@
+{
+  "_demo_note": "Copies the printed (inconsistent) total and warns about it.",
+  "document_type": "invoice",
+  "document_number": "30458",
+  "supplier_name": "קפה הרי יהודה בע\"מ",
+  "supplier_tax_id": "516902319",
+  "customer_name": "ירזין סלע",
+  "customer_tax_id": "516300423",
+  "document_date": "2026-11-30",
+  "delivery_date": null,
+  "purchase_order_number": null,
+  "target_site": "מגדל אורבן-דאטה, תל אביב",
+  "target_kitchen": "קפיטריה לובי",
+  "currency": "ILS",
+  "subtotal": "2844.60",
+  "discount": null,
+  "vat_rate": "18",
+  "vat_amount": "512.03",
+  "total_amount": "3415.63",
+  "line_items": [
+    {
+      "line_number": 1,
+      "product_name": "קפה פולים אספרסו בלנד הבית 1 ק\"ג",
+      "product_code": "CF-101",
+      "description": null,
+      "quantity": "12",
+      "unit_of_measure": "יח'",
+      "unit_price": "118.00",
+      "discount": null,
+      "line_total": "1416.00",
+      "vat_rate": null
+    },
+    {
+      "line_number": 2,
+      "product_name": "קפה נטול קפאין 1 ק\"ג",
+      "product_code": "CF-205",
+      "description": null,
+      "quantity": "4",
+      "unit_of_measure": "יח'",
+      "unit_price": "128.00",
+      "discount": null,
+      "line_total": "512.00",
+      "vat_rate": null
+    },
+    {
+      "line_number": 3,
+      "product_name": "תה צמחים מגוון 100 שקיקים",
+      "product_code": "TE-330",
+      "description": null,
+      "quantity": "10",
+      "unit_of_measure": "אריזה",
+      "unit_price": "32.50",
+      "discount": null,
+      "line_total": "325.00",
+      "vat_rate": null
+    },
+    {
+      "line_number": 4,
+      "product_name": "סוכר בשקיקים 1000 יח'",
+      "product_code": "SU-010",
+      "description": null,
+      "quantity": "6",
+      "unit_of_measure": "קרטון",
+      "unit_price": "39.00",
+      "discount": null,
+      "line_total": "234.00",
+      "vat_rate": null
+    },
+    {
+      "line_number": 5,
+      "product_name": "משקה שיבולת שועל Barista 1L",
+      "product_code": "OM-001",
+      "description": null,
+      "quantity": "24",
+      "unit_of_measure": "יח'",
+      "unit_price": "14.90",
+      "discount": null,
+      "line_total": "357.60",
+      "vat_rate": null
+    }
+  ],
+  "extraction_warnings": [
+    "הסכום לתשלום המודפס אינו תואם לסכום לפני מע\"מ ועוד מע\"מ."
+  ]
+}

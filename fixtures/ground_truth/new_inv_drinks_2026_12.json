@@ -1,0 +1,99 @@
+{
+  "case_id": "new_inv_drinks_2026_12",
+  "file": "unseen/documents/new_inv_drinks_2026_12.pdf",
+  "description": "Unseen: beverages invoice, modern layout, 3% document discount (digital PDF).",
+  "demo_data": true,
+  "expected": {
+    "document_type": "invoice",
+    "document_number": "AL-2026-5531",
+    "supplier_name": "אלון משקאות הפצה בע\"מ",
+    "supplier_tax_id": "514663822",
+    "customer_name": "ירזין סלע",
+    "customer_tax_id": "516300423",
+    "document_date": "2026-12-11",
+    "delivery_date": "2026-12-14",
+    "purchase_order_number": "PO-80427",
+    "target_site": "קמפוס גלובל-ווב, רמת גן",
+    "target_kitchen": "בר קפה",
+    "currency": "ILS",
+    "subtotal": "2443.20",
+    "discount": "73.30",
+    "vat_rate": "18",
+    "vat_amount": "426.58",
+    "total_amount": "2796.48",
+    "line_items": [
+      {
+        "line_number": 1,
+        "product_name": "מים מינרליים 1.5 ליטר (שישייה)",
+        "product_code": "B-100",
+        "description": null,
+        "quantity": "40",
+        "unit_of_measure": "שישייה",
+        "unit_price": "13.80",
+        "discount": null,
+        "line_total": "552.00",
+        "vat_rate": null
+      },
+      {
+        "line_number": 2,
+        "product_name": "סודה 1.5 ליטר (שישייה)",
+        "product_code": "B-104",
+        "description": null,
+        "quantity": "15",
+        "unit_of_measure": "שישייה",
+        "unit_price": "12.60",
+        "discount": null,
+        "line_total": "189.00",
+        "vat_rate": null
+      },
+      {
+        "line_number": 3,
+        "product_name": "מיץ תפוזים סחוט 1 ליטר",
+        "product_code": "B-210",
+        "description": null,
+        "quantity": "30",
+        "unit_of_measure": "בקבוק",
+        "unit_price": "14.90",
+        "discount": null,
+        "line_total": "447.00",
+        "vat_rate": null
+      },
+      {
+        "line_number": 4,
+        "product_name": "קפה טחון 1 ק\"ג",
+        "product_code": "B-305",
+        "description": null,
+        "quantity": "8",
+        "unit_of_measure": "יח'",
+        "unit_price": "72.00",
+        "discount": null,
+        "line_total": "576.00",
+        "vat_rate": null
+      },
+      {
+        "line_number": 5,
+        "product_name": "משקה שיבולת שועל 1 ליטר",
+        "product_code": "B-410",
+        "description": null,
+        "quantity": "36",
+        "unit_of_measure": "יח'",
+        "unit_price": "12.20",
+        "discount": null,
+        "line_total": "439.20",
+        "vat_rate": null
+      },
+      {
+        "line_number": 6,
+        "product_name": "תה ירוק 100 שקיקים",
+        "product_code": "B-512",
+        "description": null,
+        "quantity": "10",
+        "unit_of_measure": "קופסה",
+        "unit_price": "24.00",
+        "discount": null,
+        "line_total": "240.00",
+        "vat_rate": null
+      }
+    ]
+  }
+}

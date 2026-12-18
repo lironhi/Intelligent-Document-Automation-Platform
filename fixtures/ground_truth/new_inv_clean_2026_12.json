@@ -1,0 +1,99 @@
+{
+  "case_id": "new_inv_clean_2026_12",
+  "file": "unseen/documents/new_inv_clean_2026_12.pdf",
+  "description": "Unseen: cleaning-supplies invoice with line discounts, new site (digital PDF).",
+  "demo_data": true,
+  "expected": {
+    "document_type": "invoice",
+    "document_number": "C-77412",
+    "supplier_name": "ברק חומרי ניקיון בע\"מ",
+    "supplier_tax_id": "517334181",
+    "customer_name": "ירזין סלע",
+    "customer_tax_id": "516300423",
+    "document_date": "2026-12-07",
+    "delivery_date": "2026-12-08",
+    "purchase_order_number": "PO-80311",
+    "target_site": "מתחם סייבר-פארק, באר שבע",
+    "target_kitchen": "מטבח קומה 2",
+    "currency": "ILS",
+    "subtotal": "2444.80",
+    "discount": null,
+    "vat_rate": "18",
+    "vat_amount": "440.06",
+    "total_amount": "2884.86",
+    "line_items": [
+      {
+        "line_number": 1,
+        "product_name": "נוזל ניקוי רצפות 4 ליטר",
+        "product_code": "C-210",
+        "description": null,
+        "quantity": "12",
+        "unit_of_measure": "יח'",
+        "unit_price": "24.90",
+        "discount": "15.00",
+        "line_total": "283.80",
+        "vat_rate": null
+      },
+      {
+        "line_number": 2,
+        "product_name": "סבון כלים מרוכז 1 ליטר",
+        "product_code": "C-118",
+        "description": null,
+        "quantity": "24",
+        "unit_of_measure": "יח'",
+        "unit_price": "11.50",
+        "discount": null,
+        "line_total": "276.00",
+        "vat_rate": null
+      },
+      {
+        "line_number": 3,
+        "product_name": "שקיות אשפה 100 ליטר",
+        "product_code": "C-405",
+        "description": null,
+        "quantity": "30",
+        "unit_of_measure": "גליל",
+        "unit_price": "18.90",
+        "discount": "20.00",
+        "line_total": "547.00",
+        "vat_rate": null
+      },
+      {
+        "line_number": 4,
+        "product_name": "כפפות ניטריל M",
+        "product_code": "C-512",
+        "description": null,
+        "quantity": "20",
+        "unit_of_measure": "קופסה",
+        "unit_price": "27.50",
+        "discount": null,
+        "line_total": "550.00",
+        "vat_rate": null
+      },
+      {
+        "line_number": 5,
+        "product_name": "מגבות נייר תעשייתיות",
+        "product_code": "C-610",
+        "description": null,
+        "quantity": "16",
+        "unit_of_measure": "גליל",
+        "unit_price": "32.00",
+        "discount": null,
+        "line_total": "512.00",
+        "vat_rate": null
+      },
+      {
+        "line_number": 6,
+        "product_name": "חומר חיטוי משטחים 5 ליטר",
+        "product_code": "C-233",
+        "description": null,
+        "quantity": "6",
+        "unit_of_measure": "יח'",
+        "unit_price": "46.00",
+        "discount": null,
+        "line_total": "276.00",
+        "vat_rate": null
+      }
+    ]
+  }
+}

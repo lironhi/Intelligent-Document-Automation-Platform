@@ -1,0 +1,87 @@
+{
+  "case_id": "new_dn_negev_2026_12_photo",
+  "file": "unseen/documents/new_dn_negev_2026_12_photo.png",
+  "description": "Unseen: vegetable delivery note, photo (PNG), a single printed date.",
+  "demo_data": true,
+  "expected": {
+    "document_type": "delivery_note",
+    "document_number": "TN-6612",
+    "supplier_name": "חממות הנגב בע\"מ",
+    "supplier_tax_id": "518112495",
+    "customer_name": "ירזין סלע",
+    "customer_tax_id": "516300423",
+    "document_date": "2026-12-14",
+    "delivery_date": null,
+    "purchase_order_number": null,
+    "target_site": "קמפוס נובה-טק, הרצליה פיתוח",
+    "target_kitchen": "מטבח קומה 3",
+    "currency": null,
+    "subtotal": null,
+    "discount": null,
+    "vat_rate": null,
+    "vat_amount": null,
+    "total_amount": null,
+    "line_items": [
+      {
+        "line_number": 1,
+        "product_name": "עגבניות שרי",
+        "product_code": "N-01",
+        "description": null,
+        "quantity": "30",
+        "unit_of_measure": "ק\"ג",
+        "unit_price": null,
+        "discount": null,
+        "line_total": null,
+        "vat_rate": null
+      },
+      {
+        "line_number": 2,
+        "product_name": "מלפפונים",
+        "product_code": "N-04",
+        "description": null,
+        "quantity": "45",
+        "unit_of_measure": "ק\"ג",
+        "unit_price": null,
+        "discount": null,
+        "line_total": null,
+        "vat_rate": null
+      },
+      {
+        "line_number": 3,
+        "product_name": "פלפל צהוב",
+        "product_code": "N-07",
+        "description": null,
+        "quantity": "20",
+        "unit_of_measure": "ק\"ג",
+        "unit_price": null,
+        "discount": null,
+        "line_total": null,
+        "vat_rate": null
+      },
+      {
+        "line_number": 4,
+        "product_name": "חסה אייסברג",
+        "product_code": "N-10",
+        "description": null,
+        "quantity": "40",
+        "unit_of_measure": "יח'",
+        "unit_price": null,
+        "discount": null,
+        "line_total": null,
+        "vat_rate": null
+      },
+      {
+        "line_number": 5,
+        "product_name": "כוסברה",
+        "product_code": "N-15",
+        "description": null,
+        "quantity": "25",
+        "unit_of_measure": "צרור",
+        "unit_price": null,
+        "discount": null,
+        "line_total": null,
+        "vat_rate": null
+      }
+    ]
+  }
+}

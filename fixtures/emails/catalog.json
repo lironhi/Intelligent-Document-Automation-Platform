@@ -1,0 +1,167 @@
+{
+  "note": "Synthetic demonstration emails.",
+  "examples": [
+    {
+      "key": "e01_sharon_sep",
+      "file": "e01_sharon_sep.eml",
+      "title": "חשבונית ירקות - ספטמבר",
+      "scenario": "חשבונית PDF אחת (גוף HTML + טקסט)",
+      "tags": [
+        "invoice",
+        "pdf"
+      ]
+    },
+    {
+      "key": "e02_sharon_oct",
+      "file": "e02_sharon_oct.eml",
+      "title": "חשבונית ירקות - אוקטובר",
+      "scenario": "חשבונית PDF אחת, המחירים עלו",
+      "tags": [
+        "invoice",
+        "pdf"
+      ]
+    },
+    {
+      "key": "e03_galil_invoice_and_dn",
+      "file": "e03_galil_invoice_and_dn.eml",
+      "title": "מחלבות גליל - חשבונית + תעודת משלוח",
+      "scenario": "שני קבצים מצורפים (חשבונית + תעודת משלוח של אותה הזמנה) ולוגו חתימה בגוף ההודעה",
+      "tags": [
+        "invoice",
+        "delivery-note",
+        "multiple-attachments",
+        "inline-image"
+      ]
+    },
+    {
+      "key": "e04_yam_photo",
+      "file": "e04_yam_photo.eml",
+      "title": "דגי הים - צילום חשבונית",
+      "scenario": "חשבונית שצולמה בטלפון (JPEG)",
+      "tags": [
+        "invoice",
+        "photo",
+        "jpeg"
+      ]
+    },
+    {
+      "key": "e05_bakery_two_pages",
+      "file": "e05_bakery_two_pages.eml",
+      "title": "מאפיית לחם הבית - חשבונית 2 עמודים",
+      "scenario": "חשבונית PDF בת שני עמודים, 34 שורות",
+      "tags": [
+        "invoice",
+        "multi-page"
+      ]
+    },
+    {
+      "key": "e06_golan_dn_photo",
+      "file": "e06_golan_dn_photo.eml",
+      "title": "בשר טרי הגולן - צילום תעודת משלוח",
+      "scenario": "צילום תעודת משלוח (PNG), ללא מחירים",
+      "tags": [
+        "delivery-note",
+        "photo",
+        "png"
+      ]
+    },
+    {
+      "key": "e07_oren_with_pricelist",
+      "file": "e07_oren_with_pricelist.eml",
+      "title": "אורן אריזות - חשבונית + מחירון",
+      "scenario": "חשבונית ולצידה קובץ .xlsx שאינו נתמך",
+      "tags": [
+        "invoice",
+        "unsupported-attachment"
+      ]
+    },
+    {
+      "key": "e08_coffee_inconsistent",
+      "file": "e08_coffee_inconsistent.eml",
+      "title": "קפה הרי יהודה - סכומים לא תואמים",
+      "scenario": "הסכום המודפס אינו מסתדר (חוסר התאמה כספי)",
+      "tags": [
+        "invoice",
+        "needs-review"
+      ]
+    },
+    {
+      "key": "e09_tavlin_missing_fields",
+      "file": "e09_tavlin_missing_fields.eml",
+      "title": "תבלין המזרח - שדות חסרים",
+      "scenario": "חשבונית ללא תאריך וללא ח.פ.",
+      "tags": [
+        "invoice",
+        "missing-fields",
+        "needs-review"
+      ]
+    },
+    {
+      "key": "e10_emek_flyer",
+      "file": "e10_emek_flyer.eml",
+      "title": "פירות העמק - עלון פרסומי",
+      "scenario": "עלון פרסומי ב-PDF (לא חשבונית)",
+      "tags": [
+        "unsupported-document"
+      ]
+    },
+    {
+      "key": "e11_sharon_nov_scanned",
+      "file": "e11_sharon_nov_scanned.eml",
+      "title": "ירקות השרון - סריקה עם הוראה חשודה",
+      "scenario": "PDF סרוק (ללא שכבת טקסט) שמכיל משפט הזרקת פרומפט",
+      "tags": [
+        "invoice",
+        "scanned",
+        "prompt-injection"
+      ]
+    },
+    {
+      "key": "e12_sharon_dec",
+      "file": "e12_sharon_dec.eml",
+      "title": "ירקות השרון - דצמבר (תל אביב)",
+      "scenario": "חשבונית עם מספר הזמנה לאתר אחר",
+      "tags": [
+        "invoice",
+        "pdf"
+      ]
+    },
+    {
+      "key": "e13_galil_nov",
+      "file": "e13_galil_nov.eml",
+      "title": "מחלבות גליל - נובמבר",
+      "scenario": "חשבונית מוצרי חלב למטבח המרכזי",
+      "tags": [
+        "invoice",
+        "pdf"
+      ]
+    },
+    {
+      "key": "e14_forwarded_duplicate",
+      "file": "e14_forwarded_duplicate.eml",
+      "title": "העברה חוזרת של חשבונית ספטמבר",
+      "scenario": "הודעה מועברת עם אותו PDF שכבר התקבל (כפילות לפי hash)",
+      "tags": [
+        "duplicate"
+      ]
+    },
+    {
+      "key": "e15_sharon_resent_copy",
+      "file": "e15_sharon_resent_copy.eml",
+      "title": "שליחה מחדש - קובץ שונה, אותה חשבונית",
+      "scenario": "PDF שהופק מחדש לחשבונית שכבר נרשמה (כפילות לפי ספק + מספר מסמך)",
+      "tags": [
+        "duplicate"
+      ]
+    },
+    {
+      "key": "e16_corrupted_pdf",
+      "file": "e16_corrupted_pdf.eml",
+      "title": "קובץ PDF פגום",
+      "scenario": "קובץ PDF פגום (נכשל בצורה מבוקרת)",
+      "tags": [
+        "failure"
+      ]
+    }
+  ]
+}

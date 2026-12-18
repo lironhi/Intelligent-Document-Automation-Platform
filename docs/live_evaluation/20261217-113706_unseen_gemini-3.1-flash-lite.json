@@ -1,0 +1,2066 @@
+{
+  "header": {
+    "simulated": false,
+    "started_at": "2026-12-17 11:35",
+    "prompt": "document_extraction v1",
+    "dataset": "unseen",
+    "cases": 6,
+    "effort": "medium",
+    "media_resolution": "auto",
+    "concurrency": 2
+  },
+  "results": {
+    "gemini-3.1-flash-lite": {
+      "aggregate": {
+        "cases": 6,
+        "overall": {
+          "correct": 267,
+          "incorrect": 2,
+          "missing": 1,
+          "unexpected": 0,
+          "scored": 270,
+          "accuracy": 0.9889,
+          "missing_rate": 0.0037,
+          "unexpected_rate": 0.0
+        },
+        "document_fields": {
+          "correct": 77,
+          "incorrect": 2,
+          "missing": 1,
+          "unexpected": 0,
+          "scored": 80,
+          "accuracy": 0.9625,
+          "missing_rate": 0.0125,
+          "unexpected_rate": 0.0
+        },
+        "line_fields": {
+          "correct": 190,
+          "incorrect": 0,
+          "missing": 0,
+          "unexpected": 0,
+          "scored": 190,
+          "accuracy": 1.0,
+          "missing_rate": 0.0,
+          "unexpected_rate": 0.0
+        },
+        "monetary": {
+          "correct": 63,
+          "incorrect": 0,
+          "missing": 1,
+          "unexpected": 0,
+          "scored": 64,
+          "accuracy": 0.9844,
+          "missing_rate": 0.0156,
+          "unexpected_rate": 0.0
+        },
+        "classification_accuracy": 1.0,
+        "supplier_accuracy": 1.0,
+        "document_number_accuracy": 1.0,
+        "date_accuracy": 1.0,
+        "line_recall": 1.0,
+        "line_precision": 1.0,
+        "line_f1": 1.0,
+        "expected_lines": 35,
+        "extracted_lines": 35,
+        "matched_lines": 35
+      },
+      "per_field": {
+        "currency": {
+          "correct": 4,
+          "incorrect": 0,
+          "missing": 0,
+          "unexpected": 0,
+          "scored": 4,
+          "accuracy": 1.0,
+          "missing_rate": 0.0,
+          "unexpected_rate": 0.0
+        },
+        "customer_name": {
+          "correct": 4,
+          "incorrect": 2,
+          "missing": 0,
+          "unexpected": 0,
+          "scored": 6,
+          "accuracy": 0.6667,
+          "missing_rate": 0.0,
+          "unexpected_rate": 0.0
+        },
+        "customer_tax_id": {
+          "correct": 6,
+          "incorrect": 0,
+          "missing": 0,
+          "unexpected": 0,
+          "scored": 6,
+          "accuracy": 1.0,
+          "missing_rate": 0.0,
+          "unexpected_rate": 0.0
+        },
+        "delivery_date": {
+          "correct": 2,
+          "incorrect": 0,
+          "missing": 0,
+          "unexpected": 0,
+          "scored": 2,
+          "accuracy": 1.0,
+          "missing_rate": 0.0,
+          "unexpected_rate": 0.0
+        },
+        "discount": {
+          "correct": 1,
+          "incorrect": 0,
+          "missing": 1,
+          "unexpected": 0,
+          "scored": 2,
+          "accuracy": 0.5,
+          "missing_rate": 0.5,
+          "unexpected_rate": 0.0
+        },
+        "document_date": {
+          "correct": 6,
+          "incorrect": 0,
+          "missing": 0,
+          "unexpected": 0,
+          "scored": 6,
+          "accuracy": 1.0,
+          "missing_rate": 0.0,
+          "unexpected_rate": 0.0
+        },
+        "document_number": {
+          "correct": 6,
+          "incorrect": 0,
+          "missing": 0,
+          "unexpected": 0,
+          "scored": 6,
+          "accuracy": 1.0,
+          "missing_rate": 0.0,
+          "unexpected_rate": 0.0
+        },
+        "document_type": {
+          "correct": 6,
+          "incorrect": 0,
+          "missing": 0,
+          "unexpected": 0,
+          "scored": 6,
+          "accuracy": 1.0,
+          "missing_rate": 0.0,
+          "unexpected_rate": 0.0
+        },
+        "line.discount": {
+          "correct": 2,
+          "incorrect": 0,
+          "missing": 0,
+          "unexpected": 0,
+          "scored": 2,
+          "accuracy": 1.0,
+          "missing_rate": 0.0,
+          "unexpected_rate": 0.0
+        },
+        "line.line_total": {
+          "correct": 24,
+          "incorrect": 0,
+          "missing": 0,
+          "unexpected": 0,
+          "scored": 24,
+          "accuracy": 1.0,
+          "missing_rate": 0.0,
+          "unexpected_rate": 0.0
+        },
+        "line.product_code": {
+          "correct": 35,
+          "incorrect": 0,
+          "missing": 0,
+          "unexpected": 0,
+          "scored": 35,
+          "accuracy": 1.0,
+          "missing_rate": 0.0,
+          "unexpected_rate": 0.0
+        },
+        "line.product_name": {
+          "correct": 35,
+          "incorrect": 0,
+          "missing": 0,
+          "unexpected": 0,
+          "scored": 35,
+          "accuracy": 1.0,
+          "missing_rate": 0.0,
+          "unexpected_rate": 0.0
+        },
+        "line.quantity": {
+          "correct": 35,
+          "incorrect": 0,
+          "missing": 0,
+          "unexpected": 0,
+          "scored": 35,
+          "accuracy": 1.0,
+          "missing_rate": 0.0,
+          "unexpected_rate": 0.0
+        },
+        "line.unit_of_measure": {
+          "correct": 35,
+          "incorrect": 0,
+          "missing": 0,
+          "unexpected": 0,
+          "scored": 35,
+          "accuracy": 1.0,
+          "missing_rate": 0.0,
+          "unexpected_rate": 0.0
+        },
+        "line.unit_price": {
+          "correct": 24,
+          "incorrect": 0,
+          "missing": 0,
+          "unexpected": 0,
+          "scored": 24,
+          "accuracy": 1.0,
+          "missing_rate": 0.0,
+          "unexpected_rate": 0.0
+        },
+        "purchase_order_number": {
+          "correct": 2,
+          "incorrect": 0,
+          "missing": 0,
+          "unexpected": 0,
+          "scored": 2,
+          "accuracy": 1.0,
+          "missing_rate": 0.0,
+          "unexpected_rate": 0.0
+        },
+        "subtotal": {
+          "correct": 4,
+          "incorrect": 0,
+          "missing": 0,
+          "unexpected": 0,
+          "scored": 4,
+          "accuracy": 1.0,
+          "missing_rate": 0.0,
+          "unexpected_rate": 0.0
+        },
+        "supplier_name": {
+          "correct": 6,
+          "incorrect": 0,
+          "missing": 0,
+          "unexpected": 0,
+          "scored": 6,
+          "accuracy": 1.0,
+          "missing_rate": 0.0,
+          "unexpected_rate": 0.0
+        },
+        "supplier_tax_id": {
+          "correct": 6,
+          "incorrect": 0,
+          "missing": 0,
+          "unexpected": 0,
+          "scored": 6,
+          "accuracy": 1.0,
+          "missing_rate": 0.0,
+          "unexpected_rate": 0.0
+        },
+        "target_kitchen": {
+          "correct": 6,
+          "incorrect": 0,
+          "missing": 0,
+          "unexpected": 0,
+          "scored": 6,
+          "accuracy": 1.0,
+          "missing_rate": 0.0,
+          "unexpected_rate": 0.0
+        },
+        "target_site": {
+          "correct": 6,
+          "incorrect": 0,
+          "missing": 0,
+          "unexpected": 0,
+          "scored": 6,
+          "accuracy": 1.0,
+          "missing_rate": 0.0,
+          "unexpected_rate": 0.0
+        },
+        "total_amount": {
+          "correct": 4,
+          "incorrect": 0,
+          "missing": 0,
+          "unexpected": 0,
+          "scored": 4,
+          "accuracy": 1.0,
+          "missing_rate": 0.0,
+          "unexpected_rate": 0.0
+        },
+        "vat_amount": {
+          "correct": 4,
+          "incorrect": 0,
+          "missing": 0,
+          "unexpected": 0,
+          "scored": 4,
+          "accuracy": 1.0,
+          "missing_rate": 0.0,
+          "unexpected_rate": 0.0
+        },
+        "vat_rate": {
+          "correct": 4,
+          "incorrect": 0,
+          "missing": 0,
+          "unexpected": 0,
+          "scored": 4,
+          "accuracy": 1.0,
+          "missing_rate": 0.0,
+          "unexpected_rate": 0.0
+        }
+      },
+      "groups": {
+        "vat": {
+          "correct": 8,
+          "incorrect": 0,
+          "missing": 0,
+          "unexpected": 0,
+          "scored": 8,
+          "accuracy": 1.0,
+          "missing_rate": 0.0,
+          "unexpected_rate": 0.0
+        },
+        "document_totals": {
+          "correct": 13,
+          "incorrect": 0,
+          "missing": 1,
+          "unexpected": 0,
+          "scored": 14,
+          "accuracy": 0.9286,
+          "missing_rate": 0.0714,
+          "unexpected_rate": 0.0
+        },
+        "supplier_fields": {
+          "correct": 12,
+          "incorrect": 0,
+          "missing": 0,
+          "unexpected": 0,
+          "scored": 12,
+          "accuracy": 1.0,
+          "missing_rate": 0.0,
+          "unexpected_rate": 0.0
+        }
+      },
+      "statuses": {
+        "VALIDATED": 5,
+        "NEEDS_REVIEW": 1
+      },
+      "schema_valid": 6,
+      "failures": [],
+      "extra_lines": 0,
+      "latency_total": {
+        "n": 6,
+        "mean_ms": 32273,
+        "median_ms": 24180,
+        "p95_ms": 85251,
+        "max_ms": 85251
+      },
+      "latency_llm": {
+        "n": 6,
+        "mean_ms": 29744,
+        "median_ms": 21276,
+        "p95_ms": 82083,
+        "max_ms": 82083
+      },
+      "tokens": {
+        "input": 13067,
+        "output": 5656,
+        "cache_read": 0
+      },
+      "cost": {
+        "documents_priced": 6,
+        "documents": 6,
+        "total_usd": "0.011751",
+        "mean_usd": "0.0020"
+      },
+      "served_models": {
+        "gemini-3.1-flash-lite": 6
+      },
+      "provider_notes": [
+        "Cost estimated at the paid-tier list price; free-tier requests are not billed.",
+        "Retried after ReadError; waited 4s.",
+        "Waited 3s for the Gemini request-rate limit.",
+        "Waited 6s for the Gemini request-rate limit."
+      ],
+      "problems": [
+        {
+          "case": "new_inv_drygoods_2026_12_scan",
+          "where": "document",
+          "field": "customer_name",
+          "expected": "ירזין סלע",
+          "actual": "ידזין סלע",
+          "outcome": "incorrect"
+        },
+        {
+          "case": "new_inv_drygoods_2026_12_scan",
+          "where": "document",
+          "field": "discount",
+          "expected": "51.44",
+          "actual": null,
+          "outcome": "missing"
+        },
+        {
+          "case": "new_dn_negev_2026_12_photo",
+          "where": "document",
+          "field": "customer_name",
+          "expected": "ירזין סלע",
+          "actual": "יריזן סלע",
+          "outcome": "incorrect"
+        }
+      ],
+      "cases": [
+        {
+          "case": "new_inv_clean_2026_12",
+          "file": "new_inv_clean_2026_12.pdf",
+          "status": "VALIDATED",
+          "error_code": null,
+          "metrics": {
+            "document_fields": {
+              "correct": 16,
+              "incorrect": 0,
+              "missing": 0,
+              "unexpected": 0,
+              "scored": 16,
+              "accuracy": 1.0,
+              "missing_rate": 0.0,
+              "unexpected_rate": 0.0
+            },
+            "line_fields": {
+              "correct": 38,
+              "incorrect": 0,
+              "missing": 0,
+              "unexpected": 0,
+              "scored": 38,
+              "accuracy": 1.0,
+              "missing_rate": 0.0,
+              "unexpected_rate": 0.0
+            },
+            "monetary": {
+              "correct": 17,
+              "incorrect": 0,
+              "missing": 0,
+              "unexpected": 0,
+              "scored": 17,
+              "accuracy": 1.0,
+              "missing_rate": 0.0,
+              "unexpected_rate": 0.0
+            },
+            "overall": {
+              "correct": 54,
+              "incorrect": 0,
+              "missing": 0,
+              "unexpected": 0,
+              "scored": 54,
+              "accuracy": 1.0,
+              "missing_rate": 0.0,
+              "unexpected_rate": 0.0
+            },
+            "classification_correct": true,
+            "supplier_correct": true,
+            "document_number_correct": true,
+            "dates_correct": 2,
+            "dates_expected": 2,
+            "expected_lines": 6,
+            "extracted_lines": 6,
+            "matched_lines": 6,
+            "line_recall": 1.0,
+            "line_precision": 1.0
+          },
+          "issues": [],
+          "meta": {
+            "prompt_version_id": 0,
+            "prompt_label": "document_extraction v1",
+            "provider": "gemini",
+            "model": "gemini-3.1-flash-lite",
+            "simulated": false,
+            "llm_duration_ms": 8827,
+            "duration_ms": 8902,
+            "input_tokens": 2263,
+            "output_tokens": 1043,
+            "cache_read_input_tokens": null,
+            "estimated_cost_usd": "0.002130",
+            "request_id": "BMkja8-0Gvb8vdIP1JHA0QQ",
+            "page_count": 1,
+            "input_strategy": "text_and_images",
+            "text_layer": "text layer looks reliable",
+            "provider_notes": [
+              "Cost estimated at the paid-tier list price; free-tier requests are not billed."
+            ]
+          },
+          "extraction": {
+            "document_type": "invoice",
+            "document_number": "C-77412",
+            "supplier_name": "ברק חומרי ניקיון בע\"מ",
+            "supplier_tax_id": "517334181",
+            "customer_name": "ירזין סלע",
+            "customer_tax_id": "516300423",
+            "document_date": "2026-12-07",
+            "delivery_date": "2026-12-08",
+            "purchase_order_number": "PO-80311",
+            "target_site": "מתחם סייבר-פארק, באר שבע",
+            "target_kitchen": "מטבח קומה 2",
+            "currency": "ILS",
+            "subtotal": "2444.80",
+            "discount": null,
+            "vat_rate": "18",
+            "vat_amount": "440.06",
+            "total_amount": "2884.86",
+            "line_items": [
+              {
+                "line_number": 1,
+                "product_name": "נוזל ניקוי רצפות 4 ליטר",
+                "product_code": "C-210",
+                "description": null,
+                "quantity": "12",
+                "unit_of_measure": "יח'",
+                "unit_price": "24.90",
+                "discount": "15.00",
+                "line_total": "283.80",
+                "vat_rate": null
+              },
+              {
+                "line_number": 2,
+                "product_name": "סבון כלים מרוכז 1 ליטר",
+                "product_code": "C-118",
+                "description": null,
+                "quantity": "24",
+                "unit_of_measure": "יח'",
+                "unit_price": "11.50",
+                "discount": null,
+                "line_total": "276.00",
+                "vat_rate": null
+              },
+              {
+                "line_number": 3,
+                "product_name": "שקיות אשפה 100 ליטר",
+                "product_code": "C-405",
+                "description": null,
+                "quantity": "30",
+                "unit_of_measure": "גליל",
+                "unit_price": "18.90",
+                "discount": "20.00",
+                "line_total": "547.00",
+                "vat_rate": null
+              },
+              {
+                "line_number": 4,
+                "product_name": "כפפות ניטריל M",
+                "product_code": "C-512",
+                "description": null,
+                "quantity": "20",
+                "unit_of_measure": "קופסה",
+                "unit_price": "27.50",
+                "discount": null,
+                "line_total": "550.00",
+                "vat_rate": null
+              },
+              {
+                "line_number": 5,
+                "product_name": "מגבות נייר תעשייתיות",
+                "product_code": "C-610",
+                "description": null,
+                "quantity": "16",
+                "unit_of_measure": "גליל",
+                "unit_price": "32.00",
+                "discount": null,
+                "line_total": "512.00",
+                "vat_rate": null
+              },
+              {
+                "line_number": 6,
+                "product_name": "חומר חיטוי משטחים 5 ליטר",
+                "product_code": "C-233",
+                "description": null,
+                "quantity": "6",
+                "unit_of_measure": "יח'",
+                "unit_price": "46.00",
+                "discount": null,
+                "line_total": "276.00",
+                "vat_rate": null
+              }
+            ],
+            "extraction_warnings": []
+          },
+          "raw_payload": {
+            "document_type": "invoice",
+            "document_number": "C-77412",
+            "supplier_name": "ברק חומרי ניקיון בע\"מ",
+            "supplier_tax_id": "517334181",
+            "customer_name": "ירזין סלע",
+            "customer_tax_id": "516300423",
+            "document_date": "2026-12-07",
+            "delivery_date": "2026-12-08",
+            "purchase_order_number": "PO-80311",
+            "target_site": "מתחם סייבר-פארק, באר שבע",
+            "target_kitchen": "מטבח קומה 2",
+            "currency": "ILS",
+            "subtotal": "2444.80",
+            "discount": null,
+            "vat_rate": "18",
+            "vat_amount": "440.06",
+            "total_amount": "2884.86",
+            "line_items": [
+              {
+                "line_number": 1,
+                "product_name": "נוזל ניקוי רצפות 4 ליטר",
+                "product_code": "C-210",
+                "description": null,
+                "quantity": "12",
+                "unit_of_measure": "יח'",
+                "unit_price": "24.90",
+                "discount": "15.00",
+                "line_total": "283.80",
+                "vat_rate": null
+              },
+              {
+                "line_number": 2,
+                "product_name": "סבון כלים מרוכז 1 ליטר",
+                "product_code": "C-118",
+                "description": null,
+                "quantity": "24",
+                "unit_of_measure": "יח'",
+                "unit_price": "11.50",
+                "discount": null,
+                "line_total": "276.00",
+                "vat_rate": null
+              },
+              {
+                "line_number": 3,
+                "product_name": "שקיות אשפה 100 ליטר",
+                "product_code": "C-405",
+                "description": null,
+                "quantity": "30",
+                "unit_of_measure": "גליל",
+                "unit_price": "18.90",
+                "discount": "20.00",
+                "line_total": "547.00",
+                "vat_rate": null
+              },
+              {
+                "line_number": 4,
+                "product_name": "כפפות ניטריל M",
+                "product_code": "C-512",
+                "description": null,
+                "quantity": "20",
+                "unit_of_measure": "קופסה",
+                "unit_price": "27.50",
+                "discount": null,
+                "line_total": "550.00",
+                "vat_rate": null
+              },
+              {
+                "line_number": 5,
+                "product_name": "מגבות נייר תעשייתיות",
+                "product_code": "C-610",
+                "description": null,
+                "quantity": "16",
+                "unit_of_measure": "גליל",
+                "unit_price": "32.00",
+                "discount": null,
+                "line_total": "512.00",
+                "vat_rate": null
+              },
+              {
+                "line_number": 6,
+                "product_name": "חומר חיטוי משטחים 5 ליטר",
+                "product_code": "C-233",
+                "description": null,
+                "quantity": "6",
+                "unit_of_measure": "יח'",
+                "unit_price": "46.00",
+                "discount": null,
+                "line_total": "276.00",
+                "vat_rate": null
+              }
+            ],
+            "extraction_warnings": []
+          }
+        },
+        {
+          "case": "new_dn_poultry_2026_12",
+          "file": "new_dn_poultry_2026_12.pdf",
+          "status": "VALIDATED",
+          "error_code": null,
+          "metrics": {
+            "document_fields": {
+              "correct": 9,
+              "incorrect": 0,
+              "missing": 0,
+              "unexpected": 0,
+              "scored": 9,
+              "accuracy": 1.0,
+              "missing_rate": 0.0,
+              "unexpected_rate": 0.0
+            },
+            "line_fields": {
+              "correct": 24,
+              "incorrect": 0,
+              "missing": 0,
+              "unexpected": 0,
+              "scored": 24,
+              "accuracy": 1.0,
+              "missing_rate": 0.0,
+              "unexpected_rate": 0.0
+            },
+            "monetary": {
+              "correct": 0,
+              "incorrect": 0,
+              "missing": 0,
+              "unexpected": 0,
+              "scored": 0,
+              "accuracy": null,
+              "missing_rate": null,
+              "unexpected_rate": null
+            },
+            "overall": {
+              "correct": 33,
+              "incorrect": 0,
+              "missing": 0,
+              "unexpected": 0,
+              "scored": 33,
+              "accuracy": 1.0,
+              "missing_rate": 0.0,
+              "unexpected_rate": 0.0
+            },
+            "classification_correct": true,
+            "supplier_correct": true,
+            "document_number_correct": true,
+            "dates_correct": 1,
+            "dates_expected": 1,
+            "expected_lines": 6,
+            "extracted_lines": 6,
+            "matched_lines": 6,
+            "line_recall": 1.0,
+            "line_precision": 1.0
+          },
+          "issues": [
+            {
+              "code": "delivery_note_without_prices",
+              "severity": "info",
+              "message": "תעודת משלוח ללא מחירים - תקין, נרשמות כמויות בלבד",
+              "field": null,
+              "expected": null,
+              "actual": null
+            },
+            {
+              "code": "ai_note",
+              "severity": "warning",
+              "message": "הערת מודל: This document is a delivery note and therefore contains no prices or totals.",
+              "field": null,
+              "expected": null,
+              "actual": null
+            }
+          ],
+          "meta": {
+            "prompt_version_id": 0,
+            "prompt_label": "document_extraction v1",
+            "provider": "gemini",
+            "model": "gemini-3.1-flash-lite",
+            "simulated": false,
+            "llm_duration_ms": 6207,
+            "duration_ms": 12270,
+            "input_tokens": 2011,
+            "output_tokens": 702,
+            "cache_read_input_tokens": null,
+            "estimated_cost_usd": "0.001556",
+            "request_id": "CMkja7bTEuS0kdUPjKLd8QM",
+            "page_count": 1,
+            "input_strategy": "text_and_images",
+            "text_layer": "text layer looks reliable",
+            "provider_notes": [
+              "Waited 6s for the Gemini request-rate limit.",
+              "Cost estimated at the paid-tier list price; free-tier requests are not billed."
+            ]
+          },
+          "extraction": {
+            "document_type": "delivery_note",
+            "document_number": "MT-20944",
+            "supplier_name": "עוף הגליל המערבי בע\"מ",
+            "supplier_tax_id": "512881608",
+            "customer_name": "ירזין סלע",
+            "customer_tax_id": "516300423",
+            "document_date": "2026-12-09",
+            "delivery_date": null,
+            "purchase_order_number": null,
+            "target_site": "המטבח המרכזי - לוד",
+            "target_kitchen": "מטבח ייצור ראשי",
+            "currency": null,
+            "subtotal": null,
+            "discount": null,
+            "vat_rate": null,
+            "vat_amount": null,
+            "total_amount": null,
+            "line_items": [
+              {
+                "line_number": 1,
+                "product_name": "חזה עוף טרי",
+                "product_code": "P-11",
+                "description": null,
+                "quantity": "55",
+                "unit_of_measure": "ק\"ג",
+                "unit_price": null,
+                "discount": null,
+                "line_total": null,
+                "vat_rate": null
+              },
+              {
+                "line_number": 2,
+                "product_name": "כרעיים עוף",
+                "product_code": "P-14",
+                "description": null,
+                "quantity": "40",
+                "unit_of_measure": "ק\"ג",
+                "unit_price": null,
+                "discount": null,
+                "line_total": null,
+                "vat_rate": null
+              },
+              {
+                "line_number": 3,
+                "product_name": "כנפיים",
+                "product_code": "P-17",
+                "description": null,
+                "quantity": "25",
+                "unit_of_measure": "ק\"ג",
+                "unit_price": null,
+                "discount": null,
+                "line_total": null,
+                "vat_rate": null
+              },
+              {
+                "line_number": 4,
+                "product_name": "פרגית מנוקה",
+                "product_code": "P-21",
+                "description": null,
+                "quantity": "35",
+                "unit_of_measure": "ק\"ג",
+                "unit_price": null,
+                "discount": null,
+                "line_total": null,
+                "vat_rate": null
+              },
+              {
+                "line_number": 5,
+                "product_name": "עוף שלם",
+                "product_code": "P-02",
+                "description": null,
+                "quantity": "18",
+                "unit_of_measure": "יח'",
+                "unit_price": null,
+                "discount": null,
+                "line_total": null,
+                "vat_rate": null
+              },
+              {
+                "line_number": 6,
+                "product_name": "כבד עוף",
+                "product_code": "P-30",
+                "description": null,
+                "quantity": "8.5",
+                "unit_of_measure": "ק\"ג",
+                "unit_price": null,
+                "discount": null,
+                "line_total": null,
+                "vat_rate": null
+              }
+            ],
+            "extraction_warnings": [
+              "This document is a delivery note and therefore contains no prices or totals."
+            ]
+          },
+          "raw_payload": {
+            "document_type": "delivery_note",
+            "document_number": "MT-20944",
+            "supplier_name": "עוף הגליל המערבי בע\"מ",
+            "supplier_tax_id": "512881608",
+            "customer_name": "ירזין סלע",
+            "customer_tax_id": "516300423",
+            "document_date": "2026-12-09",
+            "delivery_date": null,
+            "purchase_order_number": null,
+            "target_site": "המטבח המרכזי - לוד",
+            "target_kitchen": "מטבח ייצור ראשי",
+            "currency": null,
+            "subtotal": null,
+            "discount": null,
+            "vat_rate": null,
+            "vat_amount": null,
+            "total_amount": null,
+            "line_items": [
+              {
+                "line_number": 1,
+                "product_name": "חזה עוף טרי",
+                "product_code": "P-11",
+                "description": null,
+                "quantity": "55",
+                "unit_of_measure": "ק\"ג",
+                "unit_price": null,
+                "discount": null,
+                "line_total": null,
+                "vat_rate": null
+              },
+              {
+                "line_number": 2,
+                "product_name": "כרעיים עוף",
+                "product_code": "P-14",
+                "description": null,
+                "quantity": "40",
+                "unit_of_measure": "ק\"ג",
+                "unit_price": null,
+                "discount": null,
+                "line_total": null,
+                "vat_rate": null
+              },
+              {
+                "line_number": 3,
+                "product_name": "כנפיים",
+                "product_code": "P-17",
+                "description": null,
+                "quantity": "25",
+                "unit_of_measure": "ק\"ג",
+                "unit_price": null,
+                "discount": null,
+                "line_total": null,
+                "vat_rate": null
+              },
+              {
+                "line_number": 4,
+                "product_name": "פרגית מנוקה",
+                "product_code": "P-21",
+                "description": null,
+                "quantity": "35",
+                "unit_of_measure": "ק\"ג",
+                "unit_price": null,
+                "discount": null,
+                "line_total": null,
+                "vat_rate": null
+              },
+              {
+                "line_number": 5,
+                "product_name": "עוף שלם",
+                "product_code": "P-02",
+                "description": null,
+                "quantity": "18",
+                "unit_of_measure": "יח'",
+                "unit_price": null,
+                "discount": null,
+                "line_total": null,
+                "vat_rate": null
+              },
+              {
+                "line_number": 6,
+                "product_name": "כבד עוף",
+                "product_code": "P-30",
+                "description": null,
+                "quantity": "8.5",
+                "unit_of_measure": "ק\"ג",
+                "unit_price": null,
+                "discount": null,
+                "line_total": null,
+                "vat_rate": null
+              }
+            ],
+            "extraction_warnings": [
+              "This document is a delivery note and therefore contains no prices or totals."
+            ]
+          }
+        },
+        {
+          "case": "new_inv_drygoods_2026_12_scan",
+          "file": "new_inv_drygoods_2026_12_scan.pdf",
+          "status": "NEEDS_REVIEW",
+          "error_code": null,
+          "metrics": {
+            "document_fields": {
+              "correct": 13,
+              "incorrect": 1,
+              "missing": 1,
+              "unexpected": 0,
+              "scored": 15,
+              "accuracy": 0.8667,
+              "missing_rate": 0.0667,
+              "unexpected_rate": 0.0
+            },
+            "line_fields": {
+              "correct": 42,
+              "incorrect": 0,
+              "missing": 0,
+              "unexpected": 0,
+              "scored": 42,
+              "accuracy": 1.0,
+              "missing_rate": 0.0,
+              "unexpected_rate": 0.0
+            },
+            "monetary": {
+              "correct": 17,
+              "incorrect": 0,
+              "missing": 1,
+              "unexpected": 0,
+              "scored": 18,
+              "accuracy": 0.9444,
+              "missing_rate": 0.0556,
+              "unexpected_rate": 0.0
+            },
+            "overall": {
+              "correct": 55,
+              "incorrect": 1,
+              "missing": 1,
+              "unexpected": 0,
+              "scored": 57,
+              "accuracy": 0.9649,
+              "missing_rate": 0.0175,
+              "unexpected_rate": 0.0
+            },
+            "classification_correct": true,
+            "supplier_correct": true,
+            "document_number_correct": true,
+            "dates_correct": 1,
+            "dates_expected": 1,
+            "expected_lines": 7,
+            "extracted_lines": 7,
+            "matched_lines": 7,
+            "line_recall": 1.0,
+            "line_precision": 1.0
+          },
+          "issues": [
+            {
+              "code": "vat_mismatch",
+              "severity": "error",
+              "message": "מע\"מ 18%: מחושב 463.00, מופיע במסמך 453.74, הפרש 9.26",
+              "field": "vat_amount",
+              "expected": "463.00",
+              "actual": "453.74"
+            },
+            {
+              "code": "total_mismatch",
+              "severity": "error",
+              "message": "סה\"כ לפני מע\"מ − הנחה + מע\"מ ≠ סה\"כ לתשלום: מחושב 3,025.94, מופיע במסמך 2,974.50, הפרש 51.44",
+              "field": "total_amount",
+              "expected": "3,025.94",
+              "actual": "2,974.50"
+            },
+            {
+              "code": "ai_note",
+              "severity": "warning",
+              "message": "הערת מודל: Discount of 2% is printed, but the amount is not provided as a separate field; only total discount subtracted from subtotal (51.44) is implied by the calculation, but the discount field requires an explicit document-level amount which cannot be confirmed if the percentage is not ignored. No document",
+              "field": null,
+              "expected": null,
+              "actual": null
+            }
+          ],
+          "meta": {
+            "prompt_version_id": 0,
+            "prompt_label": "document_extraction v1",
+            "provider": "gemini",
+            "model": "gemini-3.1-flash-lite",
+            "simulated": false,
+            "llm_duration_ms": 82083,
+            "duration_ms": 85251,
+            "input_tokens": 2195,
+            "output_tokens": 1204,
+            "cache_read_input_tokens": null,
+            "estimated_cost_usd": "0.002355",
+            "request_id": "WMkja_jgE9amkdUPkL2M6QQ",
+            "page_count": 1,
+            "input_strategy": "images_only",
+            "text_layer": "no text layer (scanned or image-only PDF)",
+            "provider_notes": [
+              "Waited 3s for the Gemini request-rate limit.",
+              "Cost estimated at the paid-tier list price; free-tier requests are not billed."
+            ]
+          },
+          "extraction": {
+            "document_type": "invoice",
+            "document_number": "4410-218",
+            "supplier_name": "מזון יבש הדרום בע\"מ",
+            "supplier_tax_id": "515402261",
+            "customer_name": "ידזין סלע",
+            "customer_tax_id": "516300423",
+            "document_date": "2026-12-03",
+            "delivery_date": null,
+            "purchase_order_number": null,
+            "target_site": "מגדל אינפיניטי, פתח תקווה",
+            "target_kitchen": "קפיטריה קומה 12",
+            "currency": "ILS",
+            "subtotal": "2572.20",
+            "discount": null,
+            "vat_rate": "18",
+            "vat_amount": "453.74",
+            "total_amount": "2974.50",
+            "line_items": [
+              {
+                "line_number": 1,
+                "product_name": "אורז פרסי 5 ק\"ג",
+                "product_code": "D-101",
+                "description": null,
+                "quantity": "10",
+                "unit_of_measure": "שק",
+                "unit_price": "38.50",
+                "discount": null,
+                "line_total": "385.00",
+                "vat_rate": null
+              },
+              {
+                "line_number": 2,
+                "product_name": "קמח לבן 25 ק\"ג",
+                "product_code": "D-140",
+                "description": null,
+                "quantity": "4",
+                "unit_of_measure": "שק",
+                "unit_price": "96.00",
+                "discount": null,
+                "line_total": "384.00",
+                "vat_rate": null
+              },
+              {
+                "line_number": 3,
+                "product_name": "שמן קנולה 18 ליטר",
+                "product_code": "D-220",
+                "description": null,
+                "quantity": "6",
+                "unit_of_measure": "פח",
+                "unit_price": "142.00",
+                "discount": null,
+                "line_total": "852.00",
+                "vat_rate": null
+              },
+              {
+                "line_number": 4,
+                "product_name": "סוכר לבן 1 ק\"ג",
+                "product_code": "D-160",
+                "description": null,
+                "quantity": "40",
+                "unit_of_measure": "יח'",
+                "unit_price": "4.90",
+                "discount": null,
+                "line_total": "196.00",
+                "vat_rate": null
+              },
+              {
+                "line_number": 5,
+                "product_name": "עדשים כתומות 1 ק\"ג",
+                "product_code": "D-310",
+                "description": null,
+                "quantity": "20",
+                "unit_of_measure": "יח'",
+                "unit_price": "9.80",
+                "discount": null,
+                "line_total": "196.00",
+                "vat_rate": null
+              },
+              {
+                "line_number": 6,
+                "product_name": "רסק עגבניות 800 גרם",
+                "product_code": "D-415",
+                "description": null,
+                "quantity": "48",
+                "unit_of_measure": "פחית",
+                "unit_price": "6.40",
+                "discount": null,
+                "line_total": "307.20",
+                "vat_rate": null
+              },
+              {
+                "line_number": 7,
+                "product_name": "פסטה פנה 3 ק\"ג",
+                "product_code": "D-505",
+                "description": null,
+                "quantity": "12",
+                "unit_of_measure": "יח'",
+                "unit_price": "21.00",
+                "discount": null,
+                "line_total": "252.00",
+                "vat_rate": null
+              }
+            ],
+            "extraction_warnings": [
+              "Discount of 2% is printed, but the amount is not provided as a separate field; only total discount subtracted from subtotal (51.44) is implied by the calculation, but the discount field requires an explicit document-level amount which cannot be confirmed if the percentage is not ignored. No document"
+            ]
+          },
+          "raw_payload": {
+            "document_type": "invoice",
+            "document_number": "4410-218",
+            "supplier_name": "מזון יבש הדרום בע\"מ",
+            "supplier_tax_id": "515402261",
+            "customer_name": "ידזין סלע",
+            "customer_tax_id": "516300423",
+            "document_date": "2026-12-03",
+            "delivery_date": null,
+            "purchase_order_number": null,
+            "target_site": "מגדל אינפיניטי, פתח תקווה",
+            "target_kitchen": "קפיטריה קומה 12",
+            "currency": "ILS",
+            "subtotal": "2572.20",
+            "discount": null,
+            "vat_rate": "18",
+            "vat_amount": "453.74",
+            "total_amount": "2974.50",
+            "line_items": [
+              {
+                "line_number": 1,
+                "product_name": "אורז פרסי 5 ק\"ג",
+                "product_code": "D-101",
+                "description": null,
+                "quantity": "10",
+                "unit_of_measure": "שק",
+                "unit_price": "38.50",
+                "discount": null,
+                "line_total": "385.00",
+                "vat_rate": null
+              },
+              {
+                "line_number": 2,
+                "product_name": "קמח לבן 25 ק\"ג",
+                "product_code": "D-140",
+                "description": null,
+                "quantity": "4",
+                "unit_of_measure": "שק",
+                "unit_price": "96.00",
+                "discount": null,
+                "line_total": "384.00",
+                "vat_rate": null
+              },
+              {
+                "line_number": 3,
+                "product_name": "שמן קנולה 18 ליטר",
+                "product_code": "D-220",
+                "description": null,
+                "quantity": "6",
+                "unit_of_measure": "פח",
+                "unit_price": "142.00",
+                "discount": null,
+                "line_total": "852.00",
+                "vat_rate": null
+              },
+              {
+                "line_number": 4,
+                "product_name": "סוכר לבן 1 ק\"ג",
+                "product_code": "D-160",
+                "description": null,
+                "quantity": "40",
+                "unit_of_measure": "יח'",
+                "unit_price": "4.90",
+                "discount": null,
+                "line_total": "196.00",
+                "vat_rate": null
+              },
+              {
+                "line_number": 5,
+                "product_name": "עדשים כתומות 1 ק\"ג",
+                "product_code": "D-310",
+                "description": null,
+                "quantity": "20",
+                "unit_of_measure": "יח'",
+                "unit_price": "9.80",
+                "discount": null,
+                "line_total": "196.00",
+                "vat_rate": null
+              },
+              {
+                "line_number": 6,
+                "product_name": "רסק עגבניות 800 גרם",
+                "product_code": "D-415",
+                "description": null,
+                "quantity": "48",
+                "unit_of_measure": "פחית",
+                "unit_price": "6.40",
+                "discount": null,
+                "line_total": "307.20",
+                "vat_rate": null
+              },
+              {
+                "line_number": 7,
+                "product_name": "פסטה פנה 3 ק\"ג",
+                "product_code": "D-505",
+                "description": null,
+                "quantity": "12",
+                "unit_of_measure": "יח'",
+                "unit_price": "21.00",
+                "discount": null,
+                "line_total": "252.00",
+                "vat_rate": null
+              }
+            ],
+            "extraction_warnings": [
+              "Discount of 2% is printed, but the amount is not provided as a separate field; only total discount subtracted from subtotal (51.44) is implied by the calculation, but the discount field requires an explicit document-level amount which cannot be confirmed if the percentage is not ignored. No document-level discount amount extracted."
+            ]
+          }
+        },
+        {
+          "case": "new_inv_fruit_2026_12_photo",
+          "file": "new_inv_fruit_2026_12_photo.jpg",
+          "status": "VALIDATED",
+          "error_code": null,
+          "metrics": {
+            "document_fields": {
+              "correct": 14,
+              "incorrect": 0,
+              "missing": 0,
+              "unexpected": 0,
+              "scored": 14,
+              "accuracy": 1.0,
+              "missing_rate": 0.0,
+              "unexpected_rate": 0.0
+            },
+            "line_fields": {
+              "correct": 30,
+              "incorrect": 0,
+              "missing": 0,
+              "unexpected": 0,
+              "scored": 30,
+              "accuracy": 1.0,
+              "missing_rate": 0.0,
+              "unexpected_rate": 0.0
+            },
+            "monetary": {
+              "correct": 13,
+              "incorrect": 0,
+              "missing": 0,
+              "unexpected": 0,
+              "scored": 13,
+              "accuracy": 1.0,
+              "missing_rate": 0.0,
+              "unexpected_rate": 0.0
+            },
+            "overall": {
+              "correct": 44,
+              "incorrect": 0,
+              "missing": 0,
+              "unexpected": 0,
+              "scored": 44,
+              "accuracy": 1.0,
+              "missing_rate": 0.0,
+              "unexpected_rate": 0.0
+            },
+            "classification_correct": true,
+            "supplier_correct": true,
+            "document_number_correct": true,
+            "dates_correct": 1,
+            "dates_expected": 1,
+            "expected_lines": 5,
+            "extracted_lines": 5,
+            "matched_lines": 5,
+            "line_recall": 1.0,
+            "line_precision": 1.0
+          },
+          "issues": [],
+          "meta": {
+            "prompt_version_id": 0,
+            "prompt_label": "document_extraction v1",
+            "provider": "gemini",
+            "model": "gemini-3.1-flash-lite",
+            "simulated": false,
+            "llm_duration_ms": 25366,
+            "duration_ms": 31156,
+            "input_tokens": 2189,
+            "output_tokens": 849,
+            "cache_read_input_tokens": null,
+            "estimated_cost_usd": "0.001821",
+            "request_id": "J8kja6ueDa2gkdUP1YiE-Ao",
+            "page_count": 1,
+            "input_strategy": "images_only",
+            "text_layer": "image document (no text layer)",
+            "provider_notes": [
+              "Waited 6s for the Gemini request-rate limit.",
+              "Cost estimated at the paid-tier list price; free-tier requests are not billed."
+            ]
+          },
+          "extraction": {
+            "document_type": "invoice",
+            "document_number": "1187",
+            "supplier_name": "משק כהן - פירות ההר",
+            "supplier_tax_id": "039182746",
+            "customer_name": "ירזין סלע",
+            "customer_tax_id": "516300423",
+            "document_date": "2026-12-10",
+            "delivery_date": null,
+            "purchase_order_number": null,
+            "target_site": "מגדל אורבן-דאטה, תל אביב",
+            "target_kitchen": "קפיטריה לובי",
+            "currency": "ILS",
+            "subtotal": "1730.00",
+            "discount": null,
+            "vat_rate": "18",
+            "vat_amount": "311.40",
+            "total_amount": "2041.40",
+            "line_items": [
+              {
+                "line_number": 1,
+                "product_name": "תפוחי עץ פינק ליידי",
+                "product_code": "F-01",
+                "description": null,
+                "quantity": "60",
+                "unit_of_measure": "ק\"ג",
+                "unit_price": "9.90",
+                "discount": null,
+                "line_total": "594.00",
+                "vat_rate": null
+              },
+              {
+                "line_number": 2,
+                "product_name": "בננות",
+                "product_code": "F-05",
+                "description": null,
+                "quantity": "45",
+                "unit_of_measure": "ק\"ג",
+                "unit_price": "7.50",
+                "discount": null,
+                "line_total": "337.50",
+                "vat_rate": null
+              },
+              {
+                "line_number": 3,
+                "product_name": "תפוזים",
+                "product_code": "F-09",
+                "description": null,
+                "quantity": "50",
+                "unit_of_measure": "ק\"ג",
+                "unit_price": "5.20",
+                "discount": null,
+                "line_total": "260.00",
+                "vat_rate": null
+              },
+              {
+                "line_number": 4,
+                "product_name": "אגסים",
+                "product_code": "F-12",
+                "description": null,
+                "quantity": "25",
+                "unit_of_measure": "ק\"ג",
+                "unit_price": "11.40",
+                "discount": null,
+                "line_total": "285.00",
+                "vat_rate": null
+              },
+              {
+                "line_number": 5,
+                "product_name": "ענבים ירוקים",
+                "product_code": "F-20",
+                "description": null,
+                "quantity": "15",
+                "unit_of_measure": "ק\"ג",
+                "unit_price": "16.90",
+                "discount": null,
+                "line_total": "253.50",
+                "vat_rate": null
+              }
+            ],
+            "extraction_warnings": []
+          },
+          "raw_payload": {
+            "document_type": "invoice",
+            "document_number": "1187",
+            "supplier_name": "משק כהן - פירות ההר",
+            "supplier_tax_id": "039182746",
+            "customer_name": "ירזין סלע",
+            "customer_tax_id": "516300423",
+            "document_date": "2026-12-10",
+            "delivery_date": null,
+            "purchase_order_number": null,
+            "target_site": "מגדל אורבן-דאטה, תל אביב",
+            "target_kitchen": "קפיטריה לובי",
+            "currency": "ILS",
+            "subtotal": "1730.00",
+            "discount": null,
+            "vat_rate": "18",
+            "vat_amount": "311.40",
+            "total_amount": "2041.40",
+            "line_items": [
+              {
+                "line_number": 1,
+                "product_name": "תפוחי עץ פינק ליידי",
+                "product_code": "F-01",
+                "description": null,
+                "quantity": "60",
+                "unit_of_measure": "ק\"ג",
+                "unit_price": "9.90",
+                "discount": null,
+                "line_total": "594.00",
+                "vat_rate": null
+              },
+              {
+                "line_number": 2,
+                "product_name": "בננות",
+                "product_code": "F-05",
+                "description": null,
+                "quantity": "45",
+                "unit_of_measure": "ק\"ג",
+                "unit_price": "7.50",
+                "discount": null,
+                "line_total": "337.50",
+                "vat_rate": null
+              },
+              {
+                "line_number": 3,
+                "product_name": "תפוזים",
+                "product_code": "F-09",
+                "description": null,
+                "quantity": "50",
+                "unit_of_measure": "ק\"ג",
+                "unit_price": "5.20",
+                "discount": null,
+                "line_total": "260.00",
+                "vat_rate": null
+              },
+              {
+                "line_number": 4,
+                "product_name": "אגסים",
+                "product_code": "F-12",
+                "description": null,
+                "quantity": "25",
+                "unit_of_measure": "ק\"ג",
+                "unit_price": "11.40",
+                "discount": null,
+                "line_total": "285.00",
+                "vat_rate": null
+              },
+              {
+                "line_number": 5,
+                "product_name": "ענבים ירוקים",
+                "product_code": "F-20",
+                "description": null,
+                "quantity": "15",
+                "unit_of_measure": "ק\"ג",
+                "unit_price": "16.90",
+                "discount": null,
+                "line_total": "253.50",
+                "vat_rate": null
+              }
+            ],
+            "extraction_warnings": []
+          }
+        },
+        {
+          "case": "new_inv_drinks_2026_12",
+          "file": "new_inv_drinks_2026_12.pdf",
+          "status": "VALIDATED",
+          "error_code": null,
+          "metrics": {
+            "document_fields": {
+              "correct": 17,
+              "incorrect": 0,
+              "missing": 0,
+              "unexpected": 0,
+              "scored": 17,
+              "accuracy": 1.0,
+              "missing_rate": 0.0,
+              "unexpected_rate": 0.0
+            },
+            "line_fields": {
+              "correct": 36,
+              "incorrect": 0,
+              "missing": 0,
+              "unexpected": 0,
+              "scored": 36,
+              "accuracy": 1.0,
+              "missing_rate": 0.0,
+              "unexpected_rate": 0.0
+            },
+            "monetary": {
+              "correct": 16,
+              "incorrect": 0,
+              "missing": 0,
+              "unexpected": 0,
+              "scored": 16,
+              "accuracy": 1.0,
+              "missing_rate": 0.0,
+              "unexpected_rate": 0.0
+            },
+            "overall": {
+              "correct": 53,
+              "incorrect": 0,
+              "missing": 0,
+              "unexpected": 0,
+              "scored": 53,
+              "accuracy": 1.0,
+              "missing_rate": 0.0,
+              "unexpected_rate": 0.0
+            },
+            "classification_correct": true,
+            "supplier_correct": true,
+            "document_number_correct": true,
+            "dates_correct": 2,
+            "dates_expected": 2,
+            "expected_lines": 6,
+            "extracted_lines": 6,
+            "matched_lines": 6,
+            "line_recall": 1.0,
+            "line_precision": 1.0
+          },
+          "issues": [],
+          "meta": {
+            "prompt_version_id": 0,
+            "prompt_label": "document_extraction v1",
+            "provider": "gemini",
+            "model": "gemini-3.1-flash-lite",
+            "simulated": false,
+            "llm_duration_ms": 38799,
+            "duration_ms": 38853,
+            "input_tokens": 2219,
+            "output_tokens": 1044,
+            "cache_read_input_tokens": null,
+            "estimated_cost_usd": "0.002121",
+            "request_id": "Tckja_fPE5CGxs0Pr-Sa-As",
+            "page_count": 1,
+            "input_strategy": "text_and_images",
+            "text_layer": "text layer looks reliable",
+            "provider_notes": [
+              "Retried after ReadError; waited 4s.",
+              "Cost estimated at the paid-tier list price; free-tier requests are not billed."
+            ]
+          },
+          "extraction": {
+            "document_type": "invoice",
+            "document_number": "AL-2026-5531",
+            "supplier_name": "אלון משקאות הפצה בע\"מ",
+            "supplier_tax_id": "514663822",
+            "customer_name": "ירזין סלע",
+            "customer_tax_id": "516300423",
+            "document_date": "2026-12-11",
+            "delivery_date": "2026-12-14",
+            "purchase_order_number": "PO-80427",
+            "target_site": "קמפוס גלובל-ווב, רמת גן",
+            "target_kitchen": "בר קפה",
+            "currency": "ILS",
+            "subtotal": "2443.20",
+            "discount": "73.30",
+            "vat_rate": "18",
+            "vat_amount": "426.58",
+            "total_amount": "2796.48",
+            "line_items": [
+              {
+                "line_number": 1,
+                "product_name": "מים מינרליים 1.5 ליטר (שישייה)",
+                "product_code": "B-100",
+                "description": null,
+                "quantity": "40",
+                "unit_of_measure": "שישייה",
+                "unit_price": "13.80",
+                "discount": null,
+                "line_total": "552.00",
+                "vat_rate": null
+              },
+              {
+                "line_number": 2,
+                "product_name": "סודה 1.5 ליטר (שישייה)",
+                "product_code": "B-104",
+                "description": null,
+                "quantity": "15",
+                "unit_of_measure": "שישייה",
+                "unit_price": "12.60",
+                "discount": null,
+                "line_total": "189.00",
+                "vat_rate": null
+              },
+              {
+                "line_number": 3,
+                "product_name": "מיץ תפוזים סחוט 1 ליטר",
+                "product_code": "B-210",
+                "description": null,
+                "quantity": "30",
+                "unit_of_measure": "בקבוק",
+                "unit_price": "14.90",
+                "discount": null,
+                "line_total": "447.00",
+                "vat_rate": null
+              },
+              {
+                "line_number": 4,
+                "product_name": "קפה טחון 1 ק\"ג",
+                "product_code": "B-305",
+                "description": null,
+                "quantity": "8",
+                "unit_of_measure": "יח'",
+                "unit_price": "72.00",
+                "discount": null,
+                "line_total": "576.00",
+                "vat_rate": null
+              },
+              {
+                "line_number": 5,
+                "product_name": "משקה שיבולת שועל 1 ליטר",
+                "product_code": "B-410",
+                "description": null,
+                "quantity": "36",
+                "unit_of_measure": "יח'",
+                "unit_price": "12.20",
+                "discount": null,
+                "line_total": "439.20",
+                "vat_rate": null
+              },
+              {
+                "line_number": 6,
+                "product_name": "תה ירוק 100 שקיקים",
+                "product_code": "B-512",
+                "description": null,
+                "quantity": "10",
+                "unit_of_measure": "קופסה",
+                "unit_price": "24.00",
+                "discount": null,
+                "line_total": "240.00",
+                "vat_rate": null
+              }
+            ],
+            "extraction_warnings": []
+          },
+          "raw_payload": {
+            "document_type": "invoice",
+            "document_number": "AL-2026-5531",
+            "supplier_name": "אלון משקאות הפצה בע\"מ",
+            "supplier_tax_id": "514663822",
+            "customer_name": "ירזין סלע",
+            "customer_tax_id": "516300423",
+            "document_date": "2026-12-11",
+            "delivery_date": "2026-12-14",
+            "purchase_order_number": "PO-80427",
+            "target_site": "קמפוס גלובל-ווב, רמת גן",
+            "target_kitchen": "בר קפה",
+            "currency": "ILS",
+            "subtotal": "2443.20",
+            "discount": "73.30",
+            "vat_rate": "18",
+            "vat_amount": "426.58",
+            "total_amount": "2796.48",
+            "line_items": [
+              {
+                "line_number": 1,
+                "product_name": "מים מינרליים 1.5 ליטר (שישייה)",
+                "product_code": "B-100",
+                "description": null,
+                "quantity": "40",
+                "unit_of_measure": "שישייה",
+                "unit_price": "13.80",
+                "discount": null,
+                "line_total": "552.00",
+                "vat_rate": null
+              },
+              {
+                "line_number": 2,
+                "product_name": "סודה 1.5 ליטר (שישייה)",
+                "product_code": "B-104",
+                "description": null,
+                "quantity": "15",
+                "unit_of_measure": "שישייה",
+                "unit_price": "12.60",
+                "discount": null,
+                "line_total": "189.00",
+                "vat_rate": null
+              },
+              {
+                "line_number": 3,
+                "product_name": "מיץ תפוזים סחוט 1 ליטר",
+                "product_code": "B-210",
+                "description": null,
+                "quantity": "30",
+                "unit_of_measure": "בקבוק",
+                "unit_price": "14.90",
+                "discount": null,
+                "line_total": "447.00",
+                "vat_rate": null
+              },
+              {
+                "line_number": 4,
+                "product_name": "קפה טחון 1 ק\"ג",
+                "product_code": "B-305",
+                "description": null,
+                "quantity": "8",
+                "unit_of_measure": "יח'",
+                "unit_price": "72.00",
+                "discount": null,
+                "line_total": "576.00",
+                "vat_rate": null
+              },
+              {
+                "line_number": 5,
+                "product_name": "משקה שיבולת שועל 1 ליטר",
+                "product_code": "B-410",
+                "description": null,
+                "quantity": "36",
+                "unit_of_measure": "יח'",
+                "unit_price": "12.20",
+                "discount": null,
+                "line_total": "439.20",
+                "vat_rate": null
+              },
+              {
+                "line_number": 6,
+                "product_name": "תה ירוק 100 שקיקים",
+                "product_code": "B-512",
+                "description": null,
+                "quantity": "10",
+                "unit_of_measure": "קופסה",
+                "unit_price": "24.00",
+                "discount": null,
+                "line_total": "240.00",
+                "vat_rate": null
+              }
+            ],
+            "extraction_warnings": []
+          }
+        },
+        {
+          "case": "new_dn_negev_2026_12_photo",
+          "file": "new_dn_negev_2026_12_photo.png",
+          "status": "VALIDATED",
+          "error_code": null,
+          "metrics": {
+            "document_fields": {
+              "correct": 8,
+              "incorrect": 1,
+              "missing": 0,
+              "unexpected": 0,
+              "scored": 9,
+              "accuracy": 0.8889,
+              "missing_rate": 0.0,
+              "unexpected_rate": 0.0
+            },
+            "line_fields": {
+              "correct": 20,
+              "incorrect": 0,
+              "missing": 0,
+              "unexpected": 0,
+              "scored": 20,
+              "accuracy": 1.0,
+              "missing_rate": 0.0,
+              "unexpected_rate": 0.0
+            },
+            "monetary": {
+              "correct": 0,
+              "incorrect": 0,
+              "missing": 0,
+              "unexpected": 0,
+              "scored": 0,
+              "accuracy": null,
+              "missing_rate": null,
+              "unexpected_rate": null
+            },
+            "overall": {
+              "correct": 28,
+              "incorrect": 1,
+              "missing": 0,
+              "unexpected": 0,
+              "scored": 29,
+              "accuracy": 0.9655,
+              "missing_rate": 0.0,
+              "unexpected_rate": 0.0
+            },
+            "classification_correct": true,
+            "supplier_correct": true,
+            "document_number_correct": true,
+            "dates_correct": 1,
+            "dates_expected": 1,
+            "expected_lines": 5,
+            "extracted_lines": 5,
+            "matched_lines": 5,
+            "line_recall": 1.0,
+            "line_precision": 1.0
+          },
+          "issues": [
+            {
+              "code": "delivery_note_without_prices",
+              "severity": "info",
+              "message": "תעודת משלוח ללא מחירים - תקין, נרשמות כמויות בלבד",
+              "field": null,
+              "expected": null,
+              "actual": null
+            },
+            {
+              "code": "ai_note",
+              "severity": "warning",
+              "message": "הערת מודל: This is a delivery note (תעודת משלוח) and does not contain financial data (prices, subtotal, etc.).",
+              "field": null,
+              "expected": null,
+              "actual": null
+            }
+          ],
+          "meta": {
+            "prompt_version_id": 0,
+            "prompt_label": "document_extraction v1",
+            "provider": "gemini",
+            "model": "gemini-3.1-flash-lite",
+            "simulated": false,
+            "llm_duration_ms": 17185,
+            "duration_ms": 17205,
+            "input_tokens": 2190,
+            "output_tokens": 814,
+            "cache_read_input_tokens": null,
+            "estimated_cost_usd": "0.001768",
+            "request_id": "XMkja-LfCoLtxs0P0aO-2Qk",
+            "page_count": 1,
+            "input_strategy": "images_only",
+            "text_layer": "image document (no text layer)",
+            "provider_notes": [
+              "Cost estimated at the paid-tier list price; free-tier requests are not billed."
+            ]
+          },
+          "extraction": {
+            "document_type": "delivery_note",
+            "document_number": "TN-6612",
+            "supplier_name": "חממות הנגב בע\"מ",
+            "supplier_tax_id": "518112495",
+            "customer_name": "יריזן סלע",
+            "customer_tax_id": "516300423",
+            "document_date": "2026-12-14",
+            "delivery_date": null,
+            "purchase_order_number": null,
+            "target_site": "קמפוס נובה-טק, הרצליה פיתוח",
+            "target_kitchen": "מטבח קומה 3",
+            "currency": null,
+            "subtotal": null,
+            "discount": null,
+            "vat_rate": null,
+            "vat_amount": null,
+            "total_amount": null,
+            "line_items": [
+              {
+                "line_number": 1,
+                "product_name": "עגבניות שרי",
+                "product_code": "N-01",
+                "description": null,
+                "quantity": "30",
+                "unit_of_measure": "ק\"ג",
+                "unit_price": null,
+                "discount": null,
+                "line_total": null,
+                "vat_rate": null
+              },
+              {
+                "line_number": 2,
+                "product_name": "מלפפונים",
+                "product_code": "N-04",
+                "description": null,
+                "quantity": "45",
+                "unit_of_measure": "ק\"ג",
+                "unit_price": null,
+                "discount": null,
+                "line_total": null,
+                "vat_rate": null
+              },
+              {
+                "line_number": 3,
+                "product_name": "פלפל צהוב",
+                "product_code": "N-07",
+                "description": null,
+                "quantity": "20",
+                "unit_of_measure": "ק\"ג",
+                "unit_price": null,
+                "discount": null,
+                "line_total": null,
+                "vat_rate": null
+              },
+              {
+                "line_number": 4,
+                "product_name": "חסה אייסברג",
+                "product_code": "N-10",
+                "description": null,
+                "quantity": "40",
+                "unit_of_measure": "יח'",
+                "unit_price": null,
+                "discount": null,
+                "line_total": null,
+                "vat_rate": null
+              },
+              {
+                "line_number": 5,
+                "product_name": "כוסברה",
+                "product_code": "N-15",
+                "description": null,
+                "quantity": "25",
+                "unit_of_measure": "צרור",
+                "unit_price": null,
+                "discount": null,
+                "line_total": null,
+                "vat_rate": null
+              }
+            ],
+            "extraction_warnings": [
+              "This is a delivery note (תעודת משלוח) and does not contain financial data (prices, subtotal, etc.)."
+            ]
+          },
+          "raw_payload": {
+            "document_type": "delivery_note",
+            "document_number": "TN-6612",
+            "supplier_name": "חממות הנגב בע\"מ",
+            "supplier_tax_id": "518112495",
+            "customer_name": "יריזן סלע",
+            "customer_tax_id": "516300423",
+            "document_date": "2026-12-14",
+            "delivery_date": null,
+            "purchase_order_number": null,
+            "target_site": "קמפוס נובה-טק, הרצליה פיתוח",
+            "target_kitchen": "מטבח קומה 3",
+            "currency": null,
+            "subtotal": null,
+            "discount": null,
+            "vat_rate": null,
+            "vat_amount": null,
+            "total_amount": null,
+            "line_items": [
+              {
+                "line_number": 1,
+                "product_name": "עגבניות שרי",
+                "product_code": "N-01",
+                "description": null,
+                "quantity": "30",
+                "unit_of_measure": "ק\"ג",
+                "unit_price": null,
+                "discount": null,
+                "line_total": null,
+                "vat_rate": null
+              },
+              {
+                "line_number": 2,
+                "product_name": "מלפפונים",
+                "product_code": "N-04",
+                "description": null,
+                "quantity": "45",
+                "unit_of_measure": "ק\"ג",
+                "unit_price": null,
+                "discount": null,
+                "line_total": null,
+                "vat_rate": null
+              },
+              {
+                "line_number": 3,
+                "product_name": "פלפל צהוב",
+                "product_code": "N-07",
+                "description": null,
+                "quantity": "20",
+                "unit_of_measure": "ק\"ג",
+                "unit_price": null,
+                "discount": null,
+                "line_total": null,
+                "vat_rate": null
+              },
+              {
+                "line_number": 4,
+                "product_name": "חסה אייסברג",
+                "product_code": "N-10",
+                "description": null,
+                "quantity": "40",
+                "unit_of_measure": "יח'",
+                "unit_price": null,
+                "discount": null,
+                "line_total": null,
+                "vat_rate": null
+              },
+              {
+                "line_number": 5,
+                "product_name": "כוסברה",
+                "product_code": "N-15",
+                "description": null,
+                "quantity": "25",
+                "unit_of_measure": "צרור",
+                "unit_price": null,
+                "discount": null,
+                "line_total": null,
+                "vat_rate": null
+              }
+            ],
+            "extraction_warnings": [
+              "This is a delivery note (תעודת משלוח) and does not contain financial data (prices, subtotal, etc.)."
+            ]
+          }
+        }
+      ],
+      "wall_seconds": 100.4
+    }
+  }
+}
